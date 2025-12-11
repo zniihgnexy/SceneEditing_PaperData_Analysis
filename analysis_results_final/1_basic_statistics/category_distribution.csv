@@ -1,0 +1,26 @@
+Category,Full_Name,Count,Percentage
+SR-1,SR-1: Raw Sensory / 2D,121,33.611111111111114
+SR-2,SR-2: Geometric 3D explicit,150,41.66666666666667
+SR-3,SR-3: Implicit neural,23,6.388888888888888
+SR-4,SR-4: Explicit learned,14,3.888888888888889
+SR-5,SR-5: Semantic / structured,198,55.00000000000001
+SR-6,SR-6: Unspecified / conceptual,60,16.666666666666664
+TI-1,TI-1: 2D Interfaces,27,7.5
+TI-2,TI-2: 3D / Immersive Interfaces,79,21.944444444444443
+TI-3,TI-3: Not Specified,254,70.55555555555556
+AD-1,"AD-1: Media Content (Images and videos, excluding XR)",110,30.555555555555557
+AD-2,AD-2: Robotics & Embodied Intelligence,121,33.611111111111114
+AD-3,AD-3: Autonomous Driving,30,8.333333333333332
+AD-4,AD-4: Other Industrial Settings,23,6.388888888888888
+AD-5,AD-5: Healthcare,21,5.833333333333333
+AD-6,AD-6: Virtual and Immersive Environments,132,36.666666666666664
+AD-7,AD-7: Education & Language Learning,34,9.444444444444445
+AD-8,"AD-8: Security, Ethics & Trust Systems",15,4.166666666666666
+AD-9,AD-9: Other Software and Data Tools,78,21.666666666666668
+SE-1,SE-1: Geometry Edits,25,6.944444444444445
+SE-2,SE-2: Layout Edits,33,9.166666666666666
+SE-3,SE-3: Appearance (Photometric / Material) Edits,25,6.944444444444445
+SE-4,SE-4: Semantic (Meaning / Label) Edits,12,3.3333333333333335
+SE-5,SE-5: Behavior / Temporal Edits,41,11.38888888888889
+SE-6,SE-6: Scene Perception and Analysis (no editing),297,82.5
+SE-7,SE-7: Other Interactions,24,6.666666666666667

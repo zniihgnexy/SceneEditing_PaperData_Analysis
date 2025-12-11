@@ -1,0 +1,251 @@
+Category_Group,Category,Task,Count,Papers_in_Category,Percentage
+SR,SR-1: Raw Sensory / 2D,Sense of Space,2,121,1.6528925619834711
+SR,SR-1: Raw Sensory / 2D,Acc@0.5,2,121,1.6528925619834711
+SR,SR-1: Raw Sensory / 2D,Goal Progress (GP),2,121,1.6528925619834711
+SR,SR-1: Raw Sensory / 2D,Text-based image editing (evaluated on StyleCLIP / InstructPix2Pix),1,121,0.8264462809917356
+SR,SR-1: Raw Sensory / 2D,User study (human evaluation),1,121,0.8264462809917356
+SR,SR-1: Raw Sensory / 2D,CUTE80,1,121,0.8264462809917356
+SR,SR-1: Raw Sensory / 2D,SVT,1,121,0.8264462809917356
+SR,SR-1: Raw Sensory / 2D,SVT-Perspective (SVTP),1,121,0.8264462809917356
+SR,SR-1: Raw Sensory / 2D,ICDAR 2013 (IC13),1,121,0.8264462809917356
+SR,SR-1: Raw Sensory / 2D,ICDAR 2015 (IC15),1,121,0.8264462809917356
+SR,SR-2: Geometric 3D explicit,Acc@0.5,3,150,2.0
+SR,SR-2: Geometric 3D explicit,Integration,2,150,1.3333333333333335
+SR,SR-2: Geometric 3D explicit,Utilization,2,150,1.3333333333333335
+SR,SR-2: Geometric 3D explicit,Sense of Space,2,150,1.3333333333333335
+SR,SR-2: Geometric 3D explicit,Open-vocabulary 3D semantic segmentation,2,150,1.3333333333333335
+SR,SR-2: Geometric 3D explicit,3D semantic segmentation,2,150,1.3333333333333335
+SR,SR-2: Geometric 3D explicit,3D instance segmentation,2,150,1.3333333333333335
+SR,SR-2: Geometric 3D explicit,3D object detection,2,150,1.3333333333333335
+SR,SR-2: Geometric 3D explicit,XR-EmbodiedPlanning,2,150,1.3333333333333335
+SR,SR-2: Geometric 3D explicit,multiple,2,150,1.3333333333333335
+SR,SR-3: Implicit neural,F-score@1%,1,23,4.3478260869565215
+SR,SR-3: Implicit neural,ULIP (ULIP-T / ULIP-I),1,23,4.3478260869565215
+SR,SR-3: Implicit neural,User study,1,23,4.3478260869565215
+SR,SR-3: Implicit neural,Lighting estimation (intensity error,1,23,4.3478260869565215
+SR,SR-3: Implicit neural,angular error),1,23,4.3478260869565215
+SR,SR-3: Implicit neural,Addition,1,23,4.3478260869565215
+SR,SR-3: Implicit neural,View change,1,23,4.3478260869565215
+SR,SR-3: Implicit neural,Abstract),1,23,4.3478260869565215
+SR,SR-3: Implicit neural,User study (human evaluation),1,23,4.3478260869565215
+SR,SR-3: Implicit neural,6D object pose estimation,1,23,4.3478260869565215
+SR,SR-4: Explicit learned,"VR physical interaction demos (grabbing, dragging, shooting)",1,14,7.142857142857142
+SR,SR-4: Explicit learned,Patient trust,1,14,7.142857142857142
+SR,SR-4: Explicit learned,Patient acceptance,1,14,7.142857142857142
+SR,SR-4: Explicit learned,Patient comfort,1,14,7.142857142857142
+SR,SR-4: Explicit learned,Mental workload,1,14,7.142857142857142
+SR,SR-4: Explicit learned,Usability,1,14,7.142857142857142
+SR,SR-4: Explicit learned,Training speed,1,14,7.142857142857142
+SR,SR-4: Explicit learned,Building footprint segmentation (binary segmentation,1,14,7.142857142857142
+SR,SR-4: Explicit learned,Building age prediction (zero-shot and few-shot,1,14,7.142857142857142
+SR,SR-4: Explicit learned,Housing price prediction (zero-shot and few-shot,1,14,7.142857142857142
+SR,SR-5: Semantic / structured,PEARL benchmark (Placement Evaluation of Augmented Reality ELements),2,198,1.0101010101010102
+SR,SR-5: Semantic / structured,Exact Match (EM) metric,2,198,1.0101010101010102
+SR,SR-5: Semantic / structured,Sentence-BERT (sBERT) similarity metric,2,198,1.0101010101010102
+SR,SR-5: Semantic / structured,Human evaluation,2,198,1.0101010101010102
+SR,SR-5: Semantic / structured,Integration,2,198,1.0101010101010102
+SR,SR-5: Semantic / structured,Utilization,2,198,1.0101010101010102
+SR,SR-5: Semantic / structured,User study / usability evaluation (15 participants),2,198,1.0101010101010102
+SR,SR-5: Semantic / structured,Open-vocabulary 3D semantic segmentation,2,198,1.0101010101010102
+SR,SR-5: Semantic / structured,3D semantic segmentation,2,198,1.0101010101010102
+SR,SR-5: Semantic / structured,3D instance segmentation,2,198,1.0101010101010102
+SR,SR-6: Unspecified / conceptual,System Usability Scale (SUS),3,60,5.0
+SR,SR-6: Unspecified / conceptual,UEQ-S (User Experience Questionnaire - Short,2,60,3.3333333333333335
+SR,SR-6: Unspecified / conceptual,MM-Vet,2,60,3.3333333333333335
+SR,SR-6: Unspecified / conceptual,TextVQA,2,60,3.3333333333333335
+SR,SR-6: Unspecified / conceptual,ChartQA,2,60,3.3333333333333335
+SR,SR-6: Unspecified / conceptual,MMMU,2,60,3.3333333333333335
+SR,SR-6: Unspecified / conceptual,HellaSwag,2,60,3.3333333333333335
+SR,SR-6: Unspecified / conceptual,TruthfulQA,2,60,3.3333333333333335
+SR,SR-6: Unspecified / conceptual,Power (W),1,60,1.6666666666666667
+SR,SR-6: Unspecified / conceptual,Area,1,60,1.6666666666666667
+TI,TI-1: 2D Interfaces,Edge Similarity,1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,Text-based image editing (evaluated on StyleCLIP / InstructPix2Pix),1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,User study / qualitative evaluation with DHH participants,1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,Text Question Answering (TQA) task,1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,Validation Loss,1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,Object detection (YOLOv8 frame-level detection),1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,Evaluation metrics: Mean Reciprocal Rank (MRR),1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,Q-Align (Quality Score,1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,Aesthetic Score),1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,Phase-shift modulation design for Dual Active Bridge (DAB) converter,1,27,3.7037037037037033
+TI,TI-2: 3D / Immersive Interfaces,System Usability Scale (SUS),4,79,5.063291139240507
+TI,TI-2: 3D / Immersive Interfaces,PEARL benchmark (Placement Evaluation of Augmented Reality ELements),2,79,2.5316455696202533
+TI,TI-2: 3D / Immersive Interfaces,Exact Match (EM) metric,2,79,2.5316455696202533
+TI,TI-2: 3D / Immersive Interfaces,Sentence-BERT (sBERT) similarity metric,2,79,2.5316455696202533
+TI,TI-2: 3D / Immersive Interfaces,Integration,2,79,2.5316455696202533
+TI,TI-2: 3D / Immersive Interfaces,Utilization,2,79,2.5316455696202533
+TI,TI-2: 3D / Immersive Interfaces,User study / usability evaluation (15 participants),2,79,2.5316455696202533
+TI,TI-2: 3D / Immersive Interfaces,UEQ-S (User Experience Questionnaire - Short,2,79,2.5316455696202533
+TI,TI-2: 3D / Immersive Interfaces,Sense of Space,2,79,2.5316455696202533
+TI,TI-2: 3D / Immersive Interfaces,Valid-placement rate (percentage of placements in annotated valid regions),1,79,1.2658227848101267
+TI,TI-3: Not Specified,Acc@0.5,3,254,1.1811023622047243
+TI,TI-3: Not Specified,GQA,2,254,0.7874015748031495
+TI,TI-3: Not Specified,ScienceQA-Img,2,254,0.7874015748031495
+TI,TI-3: Not Specified,POPE,2,254,0.7874015748031495
+TI,TI-3: Not Specified,Open-vocabulary 3D semantic segmentation,2,254,0.7874015748031495
+TI,TI-3: Not Specified,3D semantic segmentation,2,254,0.7874015748031495
+TI,TI-3: Not Specified,3D instance segmentation,2,254,0.7874015748031495
+TI,TI-3: Not Specified,3D object detection,2,254,0.7874015748031495
+TI,TI-3: Not Specified,XR-EmbodiedPlanning,2,254,0.7874015748031495
+TI,TI-3: Not Specified,multiple,2,254,0.7874015748031495
+AD,"AD-1: Media Content (Images and videos, excluding XR)",GQA,2,110,1.8181818181818181
+AD,"AD-1: Media Content (Images and videos, excluding XR)",ScienceQA-Img,2,110,1.8181818181818181
+AD,"AD-1: Media Content (Images and videos, excluding XR)",POPE,2,110,1.8181818181818181
+AD,"AD-1: Media Content (Images and videos, excluding XR)",Sense of Space,2,110,1.8181818181818181
+AD,"AD-1: Media Content (Images and videos, excluding XR)",MM-Vet,2,110,1.8181818181818181
+AD,"AD-1: Media Content (Images and videos, excluding XR)",TextVQA,2,110,1.8181818181818181
+AD,"AD-1: Media Content (Images and videos, excluding XR)",ChartQA,2,110,1.8181818181818181
+AD,"AD-1: Media Content (Images and videos, excluding XR)",MMMU,2,110,1.8181818181818181
+AD,"AD-1: Media Content (Images and videos, excluding XR)",F-score@1%,1,110,0.9090909090909091
+AD,"AD-1: Media Content (Images and videos, excluding XR)",ULIP (ULIP-T / ULIP-I),1,110,0.9090909090909091
+AD,AD-2: Robotics & Embodied Intelligence,Acc@0.5,3,121,2.479338842975207
+AD,AD-2: Robotics & Embodied Intelligence,User study / usability evaluation (15 participants),2,121,1.6528925619834711
+AD,AD-2: Robotics & Embodied Intelligence,Open-vocabulary 3D semantic segmentation,2,121,1.6528925619834711
+AD,AD-2: Robotics & Embodied Intelligence,3D semantic segmentation,2,121,1.6528925619834711
+AD,AD-2: Robotics & Embodied Intelligence,3D instance segmentation,2,121,1.6528925619834711
+AD,AD-2: Robotics & Embodied Intelligence,3D object detection,2,121,1.6528925619834711
+AD,AD-2: Robotics & Embodied Intelligence,XR-EmbodiedPlanning,2,121,1.6528925619834711
+AD,AD-2: Robotics & Embodied Intelligence,multiple,2,121,1.6528925619834711
+AD,AD-2: Robotics & Embodied Intelligence,overall,2,121,1.6528925619834711
+AD,AD-2: Robotics & Embodied Intelligence,Acc@0.25,2,121,1.6528925619834711
+AD,AD-3: Autonomous Driving,Lighting estimation (intensity error,1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,angular error),1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,Addition,1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,View change,1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,Abstract),1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,Vehicle aerodynamic design optimization (minimize projected frontal area / drag),1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,Metrics: projected frontal area,1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,normalized drag coefficient,1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,driver emotion recognition),1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,Text-based vehicle retrieval (CityFlow-NL benchmark),1,30,3.3333333333333335
+AD,AD-4: Other Industrial Settings,Electrical characterization (Id-Vg,1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,Id-Vd,1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,C-V),1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,Transient logic functionality simulation of standard cells (Inverter,1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,NAND,1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,NOR),1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,Industrial anomaly detection (zero-shot evaluation),1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,Industrial anomaly detection (few-shot evaluation),1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,Image-level AUROC,1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,Pixel-level AUROC,1,23,4.3478260869565215
+AD,AD-5: Healthcare,Patient trust,1,21,4.761904761904762
+AD,AD-5: Healthcare,Patient acceptance,1,21,4.761904761904762
+AD,AD-5: Healthcare,Patient comfort,1,21,4.761904761904762
+AD,AD-5: Healthcare,Mental workload,1,21,4.761904761904762
+AD,AD-5: Healthcare,Usability,1,21,4.761904761904762
+AD,AD-5: Healthcare,Biomedical Named Entity Recognition on BC5CDR,1,21,4.761904761904762
+AD,AD-5: Healthcare,Multi-label / multi-class phenotype classification on MIMIC-III,1,21,4.761904761904762
+AD,AD-5: Healthcare,multi-center external survival validation),1,21,4.761904761904762
+AD,AD-5: Healthcare,"Procedural efficiency (e.g., time/steps)",1,21,4.761904761904762
+AD,AD-5: Healthcare,Multi-agent cooperative navigation tasks (Tasks A–I),1,21,4.761904761904762
+AD,AD-6: Virtual and Immersive Environments,System Usability Scale (SUS),4,132,3.0303030303030303
+AD,AD-6: Virtual and Immersive Environments,PEARL benchmark (Placement Evaluation of Augmented Reality ELements),2,132,1.5151515151515151
+AD,AD-6: Virtual and Immersive Environments,Exact Match (EM) metric,2,132,1.5151515151515151
+AD,AD-6: Virtual and Immersive Environments,Sentence-BERT (sBERT) similarity metric,2,132,1.5151515151515151
+AD,AD-6: Virtual and Immersive Environments,Integration,2,132,1.5151515151515151
+AD,AD-6: Virtual and Immersive Environments,Utilization,2,132,1.5151515151515151
+AD,AD-6: Virtual and Immersive Environments,User study / usability evaluation (15 participants),2,132,1.5151515151515151
+AD,AD-6: Virtual and Immersive Environments,UEQ-S (User Experience Questionnaire - Short,2,132,1.5151515151515151
+AD,AD-6: Virtual and Immersive Environments,Sense of Space,2,132,1.5151515151515151
+AD,AD-6: Virtual and Immersive Environments,XR-EmbodiedPlanning,2,132,1.5151515151515151
+AD,AD-7: Education & Language Learning,System Usability Scale (SUS),2,34,5.88235294117647
+AD,AD-7: Education & Language Learning,Text Question Answering (TQA) task,1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,Validation Loss,1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,Evaluation metrics: Mean Reciprocal Rank (MRR),1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,Answer selection / Question Answering,1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,Preliminary user evaluation (usability,1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,user engagement),1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,Question-answering (QA) performance,1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,Multimodal interaction quality (text/audio/3D) evaluation,1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,Response relevance (reported % improvement),1,34,2.941176470588235
+AD,"AD-8: Security, Ethics & Trust Systems",Text-based image editing (evaluated on StyleCLIP / InstructPix2Pix),1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",External-knowledge VQA — OK-VQA / Augmented OK-VQA,1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",Object detection (YOLOv8 frame-level detection),1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",Blockchain transaction throughput (invoke/query),1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",Blockchain transaction scalability vs. number of peers,1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",Blockchain search performance (searching 2 million records latency ~4 ms),1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",User study for dataset label validation,1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",Real-time latency measurement (mean latency in ms),1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",User study for dataset labeling (human agreement validation),1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",HellaSwag,1,15,6.666666666666667
+AD,AD-9: Other Software and Data Tools,Power (W),1,78,1.282051282051282
+AD,AD-9: Other Software and Data Tools,Area,1,78,1.282051282051282
+AD,AD-9: Other Software and Data Tools,Delay,1,78,1.282051282051282
+AD,AD-9: Other Software and Data Tools,Design-space exploration of MLP (400×120×84×10),1,78,1.282051282051282
+AD,AD-9: Other Software and Data Tools,Bug report triage (bug assignment),1,78,1.282051282051282
+AD,AD-9: Other Software and Data Tools,Stratified 10-fold cross-validation (on training data),1,78,1.282051282051282
+AD,AD-9: Other Software and Data Tools,Image-text retrieval (image retrieval / cross-modal retrieval),1,78,1.282051282051282
+AD,AD-9: Other Software and Data Tools,Biomedical Named Entity Recognition on BC5CDR,1,78,1.282051282051282
+AD,AD-9: Other Software and Data Tools,Multi-label / multi-class phenotype classification on MIMIC-III,1,78,1.282051282051282
+AD,AD-9: Other Software and Data Tools,Remote Sensing Image Retrieval with Text Feedback (RSIR-TF),1,78,1.282051282051282
+SE,SE-1: Geometry Edits,F-score@1%,1,25,4.0
+SE,SE-1: Geometry Edits,ULIP (ULIP-T / ULIP-I),1,25,4.0
+SE,SE-1: Geometry Edits,User study,1,25,4.0
+SE,SE-1: Geometry Edits,"VR physical interaction demos (grabbing, dragging, shooting)",1,25,4.0
+SE,SE-1: Geometry Edits,Vehicle aerodynamic design optimization (minimize projected frontal area / drag),1,25,4.0
+SE,SE-1: Geometry Edits,Metrics: projected frontal area,1,25,4.0
+SE,SE-1: Geometry Edits,normalized drag coefficient,1,25,4.0
+SE,SE-1: Geometry Edits,Task completion time (completion-time reduction),1,25,4.0
+SE,SE-1: Geometry Edits,Qualitative user interviews / feedback,1,25,4.0
+SE,SE-1: Geometry Edits,Average Edit Error (Ad),1,25,4.0
+SE,SE-2: Layout Edits,PEARL benchmark (Placement Evaluation of Augmented Reality ELements),2,33,6.0606060606060606
+SE,SE-2: Layout Edits,Exact Match (EM) metric,2,33,6.0606060606060606
+SE,SE-2: Layout Edits,Sentence-BERT (sBERT) similarity metric,2,33,6.0606060606060606
+SE,SE-2: Layout Edits,Integration,2,33,6.0606060606060606
+SE,SE-2: Layout Edits,Utilization,2,33,6.0606060606060606
+SE,SE-2: Layout Edits,User study / usability evaluation (15 participants),2,33,6.0606060606060606
+SE,SE-2: Layout Edits,Valid-placement rate (percentage of placements in annotated valid regions),1,33,3.0303030303030303
+SE,SE-2: Layout Edits,Human evaluation,1,33,3.0303030303030303
+SE,SE-2: Layout Edits,Lighting estimation (intensity error,1,33,3.0303030303030303
+SE,SE-2: Layout Edits,angular error),1,33,3.0303030303030303
+SE,SE-3: Appearance (Photometric / Material) Edits,Sense of Space,2,25,8.0
+SE,SE-3: Appearance (Photometric / Material) Edits,Text-based image editing (evaluated on StyleCLIP / InstructPix2Pix),1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,"VR physical interaction demos (grabbing, dragging, shooting)",1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,Zero-shot Object Navigation (ObjectNav) on NOVELTYTHOR,1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,Mean Reciprocal Rank for layout ranking,1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,User study (Likert-scale) evaluations: Aesthetics,1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,Interactivity,1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,Training speed,1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,User study / subjective (perceptual) evaluation,1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,Q-Align (Quality Score,1,25,4.0
+SE,SE-4: Semantic (Meaning / Label) Edits,Text-based image editing (evaluated on StyleCLIP / InstructPix2Pix),1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,3D semantic segmentation (semantic classification evaluation),1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,Spatial search with natural language (AR demo),1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,3D semantic segmentation / object-level segmentation (evaluated in-demo),1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,Performance metrics: semantic post-processing time,1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,text query response time,1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,GPU memory usage,1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,Q-Align (Quality Score,1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,Aesthetic Score),1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,Open-vocabulary spatial search with natural language (spatial/text-query response time),1,12,8.333333333333332
+SE,SE-5: Behavior / Temporal Edits,User study / usability evaluation (15 participants),2,41,4.878048780487805
+SE,SE-5: Behavior / Temporal Edits,UEQ-S (User Experience Questionnaire - Short,2,41,4.878048780487805
+SE,SE-5: Behavior / Temporal Edits,Sense of Space,2,41,4.878048780487805
+SE,SE-5: Behavior / Temporal Edits,Lighting estimation (intensity error,1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,angular error),1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,Addition,1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,View change,1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,Abstract),1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,"VR physical interaction demos (grabbing, dragging, shooting)",1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,Patient trust,1,41,2.4390243902439024
+SE,SE-6: Scene Perception and Analysis (no editing),Acc@0.5,3,297,1.0101010101010102
+SE,SE-6: Scene Perception and Analysis (no editing),Integration,2,297,0.6734006734006733
+SE,SE-6: Scene Perception and Analysis (no editing),Utilization,2,297,0.6734006734006733
+SE,SE-6: Scene Perception and Analysis (no editing),GQA,2,297,0.6734006734006733
+SE,SE-6: Scene Perception and Analysis (no editing),ScienceQA-Img,2,297,0.6734006734006733
+SE,SE-6: Scene Perception and Analysis (no editing),POPE,2,297,0.6734006734006733
+SE,SE-6: Scene Perception and Analysis (no editing),Open-vocabulary 3D semantic segmentation,2,297,0.6734006734006733
+SE,SE-6: Scene Perception and Analysis (no editing),3D semantic segmentation,2,297,0.6734006734006733
+SE,SE-6: Scene Perception and Analysis (no editing),3D instance segmentation,2,297,0.6734006734006733
+SE,SE-6: Scene Perception and Analysis (no editing),3D object detection,2,297,0.6734006734006733
+SE,SE-7: Other Interactions,UEQ-S (User Experience Questionnaire - Short,2,24,8.333333333333332
+SE,SE-7: Other Interactions,System Usability Scale (SUS),2,24,8.333333333333332
+SE,SE-7: Other Interactions,User study / qualitative evaluation with DHH participants,1,24,4.166666666666666
+SE,SE-7: Other Interactions,"Within-subject comparative VR user study (LLM-based agent vs proposed system, 5 min per condition)",1,24,4.166666666666666
+SE,SE-7: Other Interactions,pragmatic and hedonic scales),1,24,4.166666666666666
+SE,SE-7: Other Interactions,Object retrieval,1,24,4.166666666666666
+SE,SE-7: Other Interactions,Tool use,1,24,4.166666666666666
+SE,SE-7: Other Interactions,Task decomposition,1,24,4.166666666666666
+SE,SE-7: Other Interactions,Preliminary user evaluation (usability,1,24,4.166666666666666
+SE,SE-7: Other Interactions,user engagement),1,24,4.166666666666666

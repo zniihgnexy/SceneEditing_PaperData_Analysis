@@ -1,0 +1,1324 @@
+Benchmark,Count
+% improvement in step count,1
+13-class organ classification (including 'none of them'),1
+2D image semantic segmentation,1
+2×2 between-subjects experimental design,1
+3D Captioning (including Dense Captioning),1
+3D change captioning,1
+3D change detection (reported mAP@0.25),1
+3D Dense Captioning,2
+3D dense captioning,1
+3D dense captioning (evaluation on ScanRefer and Nr3D),1
+3D Dense Captioning (Scan2Cap),1
+"3D Dense Captioning (Scan2Cap: CIDEr, BLEU-4, METEOR, ROUGE at IoU @0.25/@0.5)",1
+"3D dense captioning (Scan2Cap: CIDEr@0.5IoU, BLEU-4@0.5IoU)",1
+3D dense captioning / captioning (CIDEr,1
+3D Embodied Reference Understanding (3D-ERU) / 3D visual grounding (referring expression comprehension),1
+3D hand pose (hand pose) forecasting,1
+3D instance segmentation,2
+3D instance segmentation (open-world),1
+3D localization / novel-view bounding-box localization accuracy (highest-relevancy-pixel in box),1
+3D object captioning,1
+3D object detection,2
+3D Object Detection,1
+3D object detection on Waymo (evaluated with AP30,1
+3D object reconstruction,1
+3D occupancy prediction (following BTS/[51] evaluation protocol),1
+3D open-vocabulary semantic segmentation,1
+3D panoptic segmentation,1
+"3D part-language grounding (Part average IoU, e.g., Part avg IoU (known all))",1
+3D perception tasks: 3D occupancy prediction,1
+3D point-cloud semantic segmentation,1
+3D QA,1
+3D Question Answering,1
+3D Question Answering (ScanQA),1
+"3D question answering (ScanQA: CIDEr, Exact Match)",1
+"3D Question Answering (ScanQA: EM@1, EM@10",1
+3D Question Answering: ScanQA,1
+3D Referring Expression Comprehension (3D-REC),1
+3D referring segmentation (mIoU),1
+3D Region-of-Interest (RoI) Captioning,1
+3D room layout estimation,1
+3D Scene Captioning,1
+3D Scene Classification,1
+3D scene construction / 3D scene understanding,1
+3D Scene Graph Prediction (3DSSG benchmark) - evaluated with top-k recall R@3/R@5/R@10/R@50/R@100,1
+3D scene reconstruction,1
+3D scene reconstruction (single-view panoramic-to-3D),1
+3D scene reconstruction / 3D scene representation time (FPS) measurement,1
+3D scene reconstruction / novel view synthesis,1
+3D scene-graph place classification (accuracy / mean accuracy),1
+3D segmentation / NeRF decomposition (comparative evaluation vs. LERF and FFD),1
+3D Semantic Scene Completion (SSC),1
+3D semantic scene graph prediction,1
+3D semantic scene graph prediction (on 3DSSG),1
+3D semantic segmentation,2
+3D Semantic Segmentation,1
+3D semantic segmentation (evaluated with per-class IoU on SemanticKITTI),1
+3D semantic segmentation (label-free/zero-shot 3D semantic segmentation),1
+3D semantic segmentation (open-world / zero-shot),1
+3D semantic segmentation (S3DIS Area 5),1
+3D semantic segmentation (ScanNet close-set),1
+3D semantic segmentation (semantic classification evaluation),1
+3D semantic segmentation / object-level segmentation (evaluated in-demo),1
+3D Situated Reasoning (SQA3D: answer accuracy),1
+3D Visual Grounding,3
+3D visual grounding,2
+3D Visual Grounding (3DVG) on ScanRefer and Nr3D,1
+3D Visual Grounding (3DVG) zero-shot evaluation,1
+3D Visual Grounding (evaluations on the ScanRefer and Nr3D/Sr3D benchmarks),1
+3D visual grounding (ReferIt3D benchmarks: Nr3D & Sr3D) - grounding accuracy (target bounding box among proposals),1
+3D Visual Grounding (Regular VG),1
+3D Visual Grounding (ScanRefer benchmark,1
+"3D Visual Grounding (ScanRefer, Multi3DRefer)",1
+3D Visual Grounding (ScanRefer: Acc@0.25 / Acc@0.5,1
+"3D visual grounding (ScanRefer: Acc@0.25, Acc@0.5)",1
+3D visual grounding / referring-expression-based 3D object localization (Acc@0.25 IoU,1
+3D visual grounding / sequential grounding,1
+3D Visual Question Answering (3D VQA),1
+"3D Visual Question Answering (3D-VQA, ScanQA benchmark)",1
+3D visual question answering (ScanQA evaluated with CIDEr/BLEU-4/METEOR/ROUGE-L,1
+3D Visual Question Answering (ScanQA),1
+3D-POPE (3D Polling-based Object Probing Evaluation) — sampling strategies: Random / Popular / Adversarial,1
+3DMV-VQA (3D Multi-View Visual Question Answering) — evaluation tasks: concept,1
+3DSSG (closed-set 3D scene graph prediction benchmark),1
+3DSSG (closed-set 3D scene graph prediction),1
+"40-interaction protocol (20 tailoring, 20 non-tailoring) for end-to-end latency",1
+4D Panoptic Scene Graph (4D-PSG) generation on PSG4D,1
+5-point Likert-scale survey (27 Likert items measuring personality and LOES-S subscales),1
+6-DoF grasp detection — simulation grasping success rate (MuJoCo),1
+6-DoF physical robotic grasping — success rate (Kinova arm + Intel RealSense),1
+6-DoF pose regression (localization),1
+6D object pose estimation,1
+6D object pose tracking,1
+7:1:2 train/val/test split (following [18]),1
+80/20 chronological train/test split,1
+8:1:1 train/validation/test split protocol,1
+Abductive MAP inference (MILP-based explanation scoring),1
+Ablation study of Retrieval-Augmented Generation (RAG),1
+Abs Rel,1
+Abstract),1
+Abstractive summarization (single web-article sentence from Obama White House press conference) — evaluated by execution latency and output token count,1
+Acc@0.25,2
+Acc@0.25IoU,1
+Acc@0.5,3
+Acc@0.5 IoU),1
+Acc@0.5IoU,1
+Accuracy,11
+Accuracy (ACC),1
+Accuracy (selecting target bounding box among proposals),1
+Accuracy @ IoU=0.25,1
+Accuracy @ IoU=0.5,1
+accuracy),1
+Accuracy@0.25 (IoU),1
+Accuracy@0.5 (IoU),1
+Action accuracy,1
+Action anticipation,1
+Action classification (coarse- and fine-grained),1
+ADD (Average Distance of Model Points) metric,1
+Addition,1
+Adult Hope Scale (adapted items),1
+Aesthetic Score),1
+Affordance detection (3D point clouds) — 3D AffordanceNet benchmark / visual object affordance understanding,1
+Agent response latency (seconds),1
+AI2D,1
+ALFRED (interactive indoor planning),1
+angular error),1
+AnimDirector,1
+Anime figure generation (image-based anime figure generation),1
+Annotation efficiency / human annotation time comparison,1
+annotation-free setting),1
+Anomaly Success (AS),1
+Answer accuracy (QA accuracy / test accuracy),1
+Answer completeness,1
+Answer selection / Question Answering,1
+AP70),1
+AP@25,1
+AP@50,1
+Appearance,1
+"AR obstruction detection (binary obstructed/non-obstructed, labelled if >15% object overlap)",1
+"AR scene description (Description TPR - TPRD, Description TNR - TNRD)",1
+"AR scene perception (Perception TPR - TPRP, Perception TNR - TNRP)",1
+ArcFace cosine similarity,1
+Area,1
+Argument Pair Extraction (APE) task,1
+ArT,1
+Art Gallery,1
+Art image feature recognition / classification (metrics: recall,1
+Assistive mobile manipulation tasks: FindPer,1
+AUC (Area Under ROC) metric (used as early-stop and evaluation),1
+AUC-E (Area Under the Efficiency curve),1
+Audio Quality scored by professional evaluators / MOS),1
+Audio-Visual QA,1
+Audio-Visual Question Answering (AVQA),1
+Audio-Visual Sound Event Detection / Audio-Visual Consistency Detection,1
+Audio-visual spatial audio separation (AVSS),1
+AudioCaps (text-to-audio evaluation),1
+AudioScore,1
+Augmented reality venue visualization (ARCore) — qualitative demonstration,1
+"Automatic Speech Recognition (ASR) evaluation — Word Error Rate (WER) on LibriSpeech (dev-clean, dev-other, test-clean, test-other), VCTK, and Common Voice",1
+Average and weighted-average accuracy across datasets,1
+Average Displacement Error (ADE),1
+Average Edit Error (Ad),1
+Average localization error (meters),1
+Average Negative Log-Likelihood (NLL),1
+Average number of model iterations,1
+Balanced Accuracy (Bac),1
+Bandwidth allocation / QoS effectiveness,1
+"base/novel partition protocol (ScanNet: B15/N4, B12/N7, B10/N9",1
+Baseline comparison to SVM,1
+Baseline comparisons vs Neural Network,1
+Baseline comparisons: FireRobBrain (KG+LLM) vs Context+LLM vs LLM-only,1
+Baseline model comparison vs LLaVA-1.6-34b (evaluated on the above multiple-choice set),1
+Baseline system comparisons: SceneMaker,1
+"Baselines: expert natural placements, expert unnatural placements, random placements",1
+Bayesian Information Criterion (BIC) for GMM model selection,1
+Behavioral metrics (response time,1
+BERTScore,1
+Best-of-20 displacement error,1
+BFI-2-XS (Big Five Inventory-2 Extra Short),1
+Biomedical Named Entity Recognition on BC5CDR,1
+BLEU,3
+"BLEU (BLEU-1, BLEU-4)",1
+BLEU-4,2
+BLEU-4 (B-4),1
+"BLEU-4, ROUGE, METEOR, CIDEr)",1
+Blind ranking comparison of LLM-generated vs human-generated questions (Session 3),1
+BLINK-Spatial,1
+Blockchain search performance (searching 2 million records latency ~4 ms),1
+Blockchain transaction scalability vs. number of peers,1
+Blockchain transaction throughput (invoke/query),1
+BP2-Graph Edit Distance (BP2-GED),1
+BRISQUE,1
+Bug report triage (bug assignment),1
+Building age prediction (zero-shot and few-shot,1
+Building footprint segmentation (binary segmentation,1
+C-V),1
+"Caption quality scoring (PointLLM criteria: correctness, hallucination, general considerations, 0-5)",1
+Captioning precision/recall M P@kIoU and M R@kIoU (evaluated at IoU thresholds),1
+Cascaded end-to-end evaluation (recognizer after detector),1
+Case study / user study (qualitative evaluation with 6 HCI participants in 3 pairs),1
+Category KL divergence (CKL),1
+CEFR-based language proficiency tests (multiple-choice),1
+CEITM (Cosine Enhanced Image-Text Matching) evaluation framework,1
+Chained (multi-step) Shape Editing,1
+Chamfer Distance (CD),1
+Change captioning (remote sensing change captioning),1
+Change detection,1
+Character Error Rate (CER),1
+"Chart Question Answering (ChartQA benchmark, including ChartQA-M and ChartQA-H splits)",1
+Chart VQA (ChartQA) - Relaxed Match,1
+ChartQA,2
+Chatbot Arena (LLM evaluation platform),1
+ChatGLM2-6B,1
+ChatGPT),1
+ChooseCat,1
+ChooseRel,1
+Chroma,1
+CIDEr,9
+CIDEr metric,1
+"CIDEr@IoU (e.g., CIDEr@0.5)",1
+City-scale localization threshold (<50 m),1
+CL-TDIUC,1
+CL-VQA2.0,1
+Class Diversity,1
+Class-agnostic 3D instance segmentation,1
+CLIP (image-to-text cosine similarity),1
+CLIP image-image similarity (CLIP-I),1
+CLIP image-text direction alignment (CLIP-Dir),1
+CLIP image-text matching score,1
+CLIP image-text output similarity (CLIP-T),1
+CLIP score,1
+CLIP Score,1
+"CLIP score (OpenCLIP ViT-L/14, cosine similarity between top-down render and ""a top-down view of [scene type]"")",1
+CLIP Score (visual-text similarity via OpenCLIP ViT-L/14),1
+CLIP score (ViT-B/32),1
+CLIP Similarity (CLIP-sim),1
+CLIP similarity (text-image),1
+CLIP similarity (text–image and CLIP-shape),1
+CLIP similarity for captions,1
+CLIP zero-shot image ranking (CLIP score = cosine similarity) evaluated via ROC / precision-recall,1
+"CLIP-I, CLIP-T, Alignment, and Coherence",1
+CLIP-shape (CLIP similarity between shape phrase and rendered grayscale images),1
+Co-occurrence validation using Simpson coefficient,1
+COCO captioning (COCOCap-val2017),1
+COCO retrieval (Recall@k),1
+COCO-style novel mAP (nAP) and nAP75 on COCO 2014 validation,1
+COCO-Text,1
+"Cognitive load questionnaire (intrinsic, extraneous, germane, general)",1
+Cohen's Kappa,1
+Coherence,1
+Coherence),1
+Combinatorial generalization tests (out-of-distribution evaluation on scenes with more objects and longer-horizon instructions),1
+Comfort (jerk / Rc),1
+Comparative analysis vs traditional mannequin-based simulation,1
+Comparative baselines: ARIMA,1
+Comparative evaluation against open-vocabulary detectors (LSeg distilled into 3D / DFF and OWL-ViT),1
+"Comparative evaluation of chunking strategies (Semantic chunking, fixed-length), embedding models (Mpnet",1
+Comparative user study vs animation-graph baseline,1
+Comparative user‑input condition (node-name-only vs node+children+course),1
+CompareAttr,1
+comparison,1
+Comparison to adapted LayoutGPT baseline,1
+Comparison to standard robotic ultrasound procedure (participant user study),1
+Comparison to task-specific SOTA,1
+Comparison vs Gemini 2.0 Flash Experimental (multimodal LLM) for automated annotation,1
+comparisons to prior perpetual view generation methods (InfiniteNature-Zero,1
+Complexity-level evaluation (Easy / Medium / Hard),1
+Composed Image Retrieval (Text-Guided Image Retrieval) on Fashion200K,1
+Compositional generalization (CLEVR-CoGenT),1
+Computational overhead (reported % reduction),1
+conciseness) via expert and LLM agents,1
+Conditioned Anomaly Success (CAS),1
+Confidence-level classification / facial expression classification (CNN-based evaluation on collected video data),1
+Consideration for Future Consequences scale,1
+Consumed API tokens (token usage reduction),1
+Consumed tokens,1
+Content relevance,1
+Context Precision (CP),1
+"Contextual recommendation / contextual fit (user contextual-fit rating, e.g., 4.1/5)",1
+Continual Language Scenario (ConLS),1
+Continual Vision-Language Scenario (ConVLS),1
+Continual Visual Question Answering (CL-VQA) evaluation in three scenarios: Continual Vision Scenario (ConVS),1
+Continuous Vision-and-Language Navigation (VLN-CE) on R2R-CE and RxR-CE,1
+Contrast audit (Lighthouse based on WCAG 2.1),1
+"Controllable Zero-shot Image Captioning (control types: length, infilling, styles, parts-of-speech)",1
+Convenience Store,1
+Conversational recommendation (recommendation and dialogue tasks),1
+coordinating clothing,1
+Corpus-based grounding evaluation on the 54-example corpus (grounding performance),1
+Correct Response Rate (CRR),1
+Cosine similarity (similarity metric used for evaluation/recommendation),1
+counting,1
+Coverage (COV),1
+Crime rate prediction (Spearman correlation),1
+Cross-attention map visualization/analysis,1
+Cross-domain generalization (cross-domain evaluation),1
+"Cross-model generalization protocol (train on ProGAN real/fake, test on unseen generative models)",1
+Cross-scene generalization (unseen scenes) evaluation,1
+Crowd-sourced instructions,1
+CrowS-Pairs (bias evaluation),1
+Cumulative reward / return,1
+Custom evaluation protocol: Accuracy (weight 0.4),1
+Custom perceived realism questionnaire,1
+Custom post-study questionnaire (5-point Likert),1
+Custom simulated robotic task benchmark (clear / abstract / creative prompts),1
+CUTE80,1
+CVDN,1
+CVDN (dialogue VLN),1
+Cybersickness prediction / detection (classification),1
+Cybersickness reduction (user-study evaluation on Maze simulation),1
+cycle time (seconds),1
+D-SSIM,1
+Data-efficiency and generalization evaluations (unseen object co-occurrences / new scenes),1
+Data-efficient / few-shot 3D learning,1
+data-efficient / limited-label learning evaluation,1
+Decision tree learning (using PlayTennis),1
+Delay,1
+Dense Video Captioning (YouCook2) — SODA_c,1
+"Dense video captioning: BLEU-1/2/3/4, METEOR, CIDEr (evaluated on matched pairs using IOU thresholds [0.3, 0.5, 0.7, 0.9])",1
+Dense-captioning evaluation metrics CIDEr,1
+Depth estimation quality comparison: Standard vs Multi-Resolution (using MiDaS),1
+Depth-estimation quality comparison (Standard vs Multi-Resolution),1
+Design-space exploration of MLP (400×120×84×10),1
+Detailed description,1
+"Detection & grounding tasks (OCR, Image/Element Grounding, Layout Analysis) - localization/detection evaluation protocols",1
+Dialogue metrics: Distinct-2,1
+Dialogue writing,1
+Dice coefficient (evaluation metric),1
+Direct spatial reasoning (metric distance/size estimation),1
+Distinct-3,1
+Distinct-4,1
+Diversity,1
+Diversity (interaction diversity) evaluation,1
+diversity metrics (reported diversity scores),1
+DocVQA,1
+Domain generalization evaluation,1
+Downstream anomaly detection task (evaluated with F1-score),1
+DPG-Bench (semantic/pointing evaluation),1
+DrawBench,1
+driver emotion recognition),1
+Driver state recognition (driver distraction recognition,1
+Dynamic Scene Adaptation / Scene Graph Generation (Scene Change Detection Accuracy - SCDA,1
+easy/hard and view-dependent/view-independent (Nr3D),1
+ECBench (embodied/egocentric VideoQA benchmark),1
+ECEval evaluation protocol,1
+Edge Similarity,1
+educational effectiveness,1
+Educational effectiveness assessment,1
+Efficiency,1
+Efficiency (average speed / Re),1
+"Efficiency (inference time, e.g., seconds/image)",1
+Efficiency Metrics (Memory consumption at 1cm resolution,1
+"efficiency metrics: FLOPs, Params, inference speed",1
+Electrical characterization (Id-Vg,1
+Email writing,1
+Embedded device performance (Average Accuracy,1
+Embodied / Egocentric Video Question Answering (open-vocabulary VideoQA task with static/dynamic/hallucination subsets),1
+Embodied Question Answering (EQA v1,1
+Embodied Question Answering (EQA) (held-out generalization),1
+embodiment,1
+Emotion,1
+Emotion and Arousal Checklist,1
+Emphasis,1
+End-to-end latency,1
+Energy Score (constraint satisfaction),1
+Engagement survey,1
+EntityScore,1
+Episode-based evaluation (1100 episodes across 11 HSSD scenes),1
+error rate,1
+Error rate measurement,1
+error rate),1
+Error-type analysis (letter omission/addition/substitution/transposition),1
+Euclidean-distance (meters) metric,1
+"evaluated via LLM evaluator scores 1-5 and human/manual scoring, repeated samples per dataset)",1
+"evaluated with ROC-AUC, Accuracy, F1)",1
+"evaluated with Spearman correlation, F1, MAE)",1
+"evaluated with Spearman correlation, MAE)",1
+evaluation categories: unique,1
+Evaluation metric: Accuracy,1
+Evaluation metrics for answer matching: EM@1,1
+Evaluation metrics reported: Accuracy,1
+Evaluation metrics used: FID,1
+Evaluation metrics/protocols: classification accuracy,1
+"Evaluation metrics/protocols: overall task success rate (reported e.g., 98.78%), primitive/recognition accuracy (e.g., 97.75% shape recognition, 100% corrosion/alignment), pose estimation error (<0.5 mm), RPSN sampling success rate and average sampling attempts, planning success rate comparisons (e.g., >95.7%)",1
+Evaluation metrics: 3D IoU,1
+Evaluation metrics: Acc@0.25,1
+Evaluation metrics: Accuracy,3
+Evaluation metrics: Average Precision (AP) (COCO-style mAP over IoU=[0.50:0.05:0.95]),1
+Evaluation metrics: BLEU,2
+Evaluation metrics: CIDEr,1
+Evaluation metrics: Fréchet Inception Distance (FID) on rendered images,1
+evaluation metrics: hIoU (harmonic IoU),1
+Evaluation metrics: mean accuracy (mAcc),1
+Evaluation metrics: Mean Reciprocal Rank (MRR),1
+Evaluation metrics: mIoU,1
+Evaluation metrics: Precision,2
+Evaluation metrics: PSNR,1
+"Evaluation metrics: Recall (R), mean Recall (mR) — reported as R@K and mR@K (e.g., @10/@20/@50)",1
+Evaluation metrics: Remote Grounding Success (RGS),1
+"Evaluation metrics: subtask-accuracy (s-acc), task-accuracy (t-acc), subtask-precision (s-prec), subtask-recall (s-rec)",1
+Evaluation metrics: Success Rate (SR),5
+"Evaluation metrics: success rate/correctness, efficiency (number of search rounds), stability/robustness (repeatability over trials)",1
+Evaluation metrics: Trajectory Length (TL),1
+"Evaluation metrics: δ < 1.25, δ < 1.25^2, δ < 1.25^3",1
+Evaluation protocol: 10 runs per prompt with average similarity score,1
+"Evaluation protocol: 127 (query,scene) pairs over 7 scenes",1
+Evaluation protocol: attention-knockout intervention measured via relative change in answer probability (pc%),1
+Evaluation protocol: each task tested 10 times (reporting task success/accuracy),1
+Evaluation protocol: Exploration (Stage 01) vs Memory-based Navigation (Stage 02) (offline and online modes),1
+Evaluation protocol: multi-view novel-view synthesis comparison (following [63]),1
+Evaluation protocol: val seen / val unseen splits,1
+"Evaluation protocols: varying video input fraction F for SGA (e.g., 0.3, 0.5)",1
+Evaluation ranges [4-20m] and [4-50m],1
+evaluation splits: Overall / Easy / Hard,1
+Evaluation splits: unique,1
+Evaluation splits: val unseen,1
+evaluation subsets: unique/multiple (ScanRefer),1
+"Evaluation subsets: Unique/Multiple (ScanRefer), Overall/Hard (Nr3D/Sr3D)",1
+Evaluation via Success regions (goal-pose correctness) reported as success rate (%),1
+Evaluation with fine-grained class vocabularies,1
+evaluation with/without graph constraints,1
+Event recommendation (LLM embeddings + cosine similarity),1
+Exact Match (EM) metric,2
+Experimental conditions: Minor Adjustment,1
+"Experimental task suite: (1) Sleeve replacement during disassembly, (2) Obstacle clearance affecting disassembly, (3) Continuous large-scale screw disassembly, (4) Disassembly in designated areas",1
+External-knowledge VQA — OK-VQA / Augmented OK-VQA,1
+Eye-tracking metrics,1
+F-score,1
+F-score@1%,1
+F1,3
+F1 (avg over IoU thresholds 0.3/0.5/0.7/0.9),1
+F1 score,3
+F1-score,1
+Fact Checking,1
+Factual consistency,1
+FAD (Fréchet Audio Distance),1
+Failure detection (on 12 simulated AI2Thor kitchen tasks),1
+Failure recovery/replanning (recovery success vs LLM-only baseline on same tasks),1
+Faiss),1
+Faithfulness,1
+FAO (From Anywhere to Object) benchmark,1
+Fast-Food Store,1
+"Few-shot classification (W-way S-shot protocol, multiple runs averaged)",1
+"Few-shot evaluation (5%, 10%, 20% splits)",1
+"Few-shot evaluation protocol details: KNN and LightGBM classifiers on q=5 quantiles, 30% training split, average over 5 random draws",1
+Few-shot image manipulation (in-distribution and out-of-distribution evaluation settings),1
+Few-shot object detection (K-shot evaluation),1
+"FG-OVD fine-grained benchmarks — Difficulty-based (Trivial, Easy, Medium, Hard) and Attribute-based (Color, Material, Pattern, Transparency) evaluated via Mean Rank",1
+FID,2
+FID (rendered scene images from 4 camera angles),1
+FID),1
+Fidelity,2
+Final Displacement Error (FDE),1
+Final Edit Error (Fd),1
+Final-scene similarity score (Jaccard-like) for comparing resulting scene tables to valid solution tables,1
+FindObj,1
+FindTar,1
+Fine-grained Audible Video Description (FAVD) task / FAVDBench,1
+Fine-grained text-audio alignment evaluation (caption complexity categorization with relevance and accuracy ratings),1
+Fine-grained text–image retrieval,1
+Fine-tuned evaluation,1
+Five custom Unity VR role-play scenarios: Fruit & Vegetable Store,1
+FLARE22 (MICCAI 2022) semi-supervised abdominal multi-organ MRI segmentation,1
+Frame-level retrieval / Retrieval-Augmented Generation (RetrievalQA) for semantic frame retrieval,1
+Frechet Inception Distance (FID),2
+frequency-weighted mean IoU (f-mIoU),1
+Fréchet Color Distance (FCD) (adapted from FID),1
+Fréchet Inception Distance (FID),3
+Fréchet Point Distance (FPD),1
+Fréchet Pointcloud Distance (FPD) on sampled point clouds,1
+Fréchet Video Distance (FVD),1
+Future Self-Continuity Questionnaire (FSCQ),1
+FVD (Fréchet Video Distance),1
+Game Room,1
+GazeAtObj,1
+General knowledge retention (accuracy on small QA set),1
+General text-conditioned HSI multi-task benchmark (proposed by paper),1
+Generation latency (seconds),1
+GenEval,1
+GenEval (semantic accuracy),1
+gIoU (used in set loss),1
+Goal,1
+Goal Progress (GP),2
+GPT-4 Eemotion estimation time),1
+GPT-Backbone-FPT,1
+GPU memory usage,1
+GPU Utilization,1
+GQA,2
+GQA question groups (ChooseAttr,1
+GradCAM visualization (qualitative),1
+"Grammatical error correction / communication competence evaluation (number of corrections, error types, fluency measures)",1
+Graph Edit Distance (GED),1
+GRIT,1
+"Grounding Accuracy (%) (data-efficient / low-resource evaluation at 1%, 2.5%, 5%, 10% labeled training data)",1
+Grounding evaluation (Grounding Accuracy / Hallucination Rate),1
+Grounding without Object Name (VG-w/o-ON),1
+GSM8k),1
+Hallucination,1
+Hand-object interaction detection using EgoHOS (used as component/model),1
+hAP50 (harmonic AP@50),1
+harmonic IoU (hIoU),1
+harmonic mean IoU (hIoU),1
+HASOC shared-task evaluation (Hasoc2021 variants reported),1
+HellaSwag,2
+HellaSwag (commonsense sentence completion/NLI),1
+Hierarchical LTL planning / Optimal planning with AMRA* (cost-minimization),1
+Hierarchical map understanding (building/person location identification,1
+Hierarchical Task Analysis (automatic task-hierarchy generation),1
+"Highlight Detection (QVHighlights) — mAP@IoU (0.5, 0.75)",1
+HIT@1,1
+HOI interpolation,1
+HOI prediction,1
+HOI-to-text generation,1
+HOST,1
+Housing price prediction (zero-shot and few-shot,1
+HPO extraction and mapping on BioLarkGSC+,1
+hPQ (harmonic PQ),1
+Human evaluation,2
+Human evaluation (user study / preference rate),1
+Human evaluation of generated AAS instance models (effective generation rate),1
+Human evaluation of placement naturalness,1
+Human evaluation via Amazon Mechanical Turk (AMT),1
+Human evaluation: Fluency (0-2),1
+Human inspection of LLM-generated suggestions,1
+Human pairwise preference studies (HOLODECK vs ProcTHOR),1
+"Human pairwise ranking / Reciprocal Rank (user study with 15 annotators, top-down render comparisons)",1
+Human preference / user study (pairwise comparisons vs. baselines),1
+"Human preference evaluation (pairwise forced-choice on diversity, visual quality, scene complexity, overall interesting-ness)",1
+Human vs VLM comparison (user study),1
+Human-defined baseline (BERTScore comparison),1
+"ICAGC 2024 Challenge evaluation (Track 2) — subjective evaluation with weighted scores for Speaker similarity (weight 0.3), Emotional inspiration (weight 0.3), Convincing matching (weight 0.4)",1
+ICAGC 2024 Track 1 challenge evaluation (Quality,1
+ICDAR 2013 (IC13),1
+ICDAR 2015 (IC15),1
+Id-Vd,1
+Identification Accuracy,1
+Identity-preservation metrics: LPIPS,1
+Image Captioning,1
+"Image captioning (MS COCO) evaluated with CHAIR metrics (CHAIRi, CHAIRs) and Cover",1
+Image Captioning - BLEU@4,1
+Image classification (MNIST),1
+Image Diversity,1
+Image generation: MJHQ FID-30k (FID),1
+image quality,1
+Image retrieval performance (retrieval time vs. number of nodes,1
+Image-conditioned (single-image-to-3D) generation,1
+Image-level AUROC,1
+Image-level binary change/no-change classification,1
+Image-text retrieval (image retrieval / cross-modal retrieval),1
+Image-to-image cosine similarity,1
+Image-to-shape,1
+Image-Variation (image-to-image variation),1
+ImageNet class-conditional generation (autoregressive) evaluation,1
+Image–caption CLIP similarity (CLIP score) for filtering/evaluation,1
+In-context VLM evaluation using EILEV (eilev-blip2-opt-2.7b),1
+In-domain vs Out-of-domain evaluation protocol (for image-variation comparisons),1
+Inception Score,1
+Inception Score (IS),2
+Independent-samples t-test (comparative analysis),1
+"Independent-subjects user study protocol (N=210, Prolific recruitment)",1
+Indoor cellular RSS fingerprinting localization (position regression),1
+Indoor scene generation (comparison to ATISS and LayoutGPT),1
+Indoor visual navigation (hallway) — find red valve,1
+Industrial anomaly detection (few-shot evaluation),1
+Industrial anomaly detection (zero-shot evaluation),1
+Inference speed / latency (wall-clock time in ms),1
+inference throughput tokens/s,1
+Inference Time (ms),1
+Inference time / efficiency,1
+"Information manipulation detection (accuracy, detection latency)",2
+Informativeness (0-2),1
+InfoVQA,1
+Instance segmentation (pretraining on ScanNet200),1
+Instance-image-goal Navigation (IIN) on HM3D,1
+Integration,2
+Intelligent object inventory (object re-identification / missing-unchanged object detection),1
+Intelligent object inventory / object change detection (missing/unchanged objects) (AR demo),1
+Intention to use (survey measure),1
+Inter-chiplet communication overhead / link congestion (NoP),1
+Inter-cluster Distance,1
+interaction frequency,1
+"Interactive Q&A user-study protocol (Sessions 1–3, Wizard-of-Oz)",1
+Interactive VR physical interaction demos,1
+Interactivity,1
+Interactivity),1
+Interpenetration Volume (IV) and penetration depth,1
+Intersection over Union (IoU),3
+Intersection-with-Ground truth (IWG),1
+Intervention type prediction,1
+Intra-cluster Distance),1
+in‑immersion cybersickness rating (Fast Motion Sickness Scale or Likert 0–10),1
+IOU-M (mean IoU for moved objects),1
+IoU@0.25,1
+IoU@0.5,1
+Joint multitask evaluation (simultaneous change detection + captioning),1
+Joint subject-predicate-object triplet (relationship) prediction evaluation,1
+judging doneness of meat,1
+Kernel Inception Distance (KID),1
+KID,1
+KL,1
+KL divergence (furniture category distribution),1
+Knowledge object / entity recognition,1
+Knowledge Question Answering (domain-specific QA) / Fault diagnosis Q&A (demonstration),1
+Knowledge transfer test,1
+L1 loss,2
+Language error-detection task (binary TP/FN) evaluated via Sensitivity (TP/(TP+FN)),1
+Language-only localization,1
+Latency measurement (mean and std of component response times),1
+Latency measurements (Whisper transcription processing time,1
+Latent L2 distance,1
+Learning satisfaction (survey measure),1
+leave-one-subject-out cross-validation (subject-specific testing protocol),1
+LibriSpeech (ASR/WER),1
+Lighting estimation (intensity error,1
+"Limited-data training protocol (evaluation at 100%, 10%, 1%, 0.4%, 0.2%, 0.1% of training data)",1
+Llama-2-13B-Chat,1
+LLaVA-Bench In-the-Wild (long-form visual QA),1
+"LLM evaluation protocol: 4-step task (1) shape recognition from image, (2) definition of FFF printing parameters and setup, (3) prediction of mechanical properties, (4) generation of case‑specific .gcode for a Cartesian 3D printer",1
+"LLM evaluation: local deployability, cost, inference time (time to first token)",1
+"LLM inference latency (Time-To-First-Token, TTFT)",1
+LLM PBOM-generation evaluation (custom fine-tuned Llama2 on pull-request/Test/vulnerability-scan data),1
+"LLM-As-Planner comparison (GPT-4, LLaMA2) evaluation protocol",1
+lm-evaluation-harness (ARC,1
+Localization metrics Acc@0.25IoU and Acc@0.5IoU,1
+"Localization: Average Precision and Average Recall @ IOU [0.3, 0.5, 0.7, 0.9]",1
+LOES-S (Learning Object Evaluation Scale for Students),1
+log10,1
+LogicalObj,1
+Long-horizon instance navigation tasks (displaced instance exploration) in Habitat,1
+Long-Term Task Evaluation (Task Success Rate for consecutive tasks),1
+LPIPS,5
+LPIPS (Learned Perceptual Image Patch Similarity),1
+LPIPS (perceptual image distance used in MRC),1
+LPIPS (perceptual similarity),2
+LPIPS),1
+LSTM,1
+"m@kIoU evaluation protocol (IoU thresholds: 0.25, 0.5)",1
+mAcc,1
+Macro F-score,1
+Manual corrections / error rates,1
+Manual keystrokes reduction (keystrokes saved),1
+mAP@50 (detection evaluation),1
+Material / physical-property analysis,1
+Material analysis (physical property prediction),1
+Mathverse,1
+MathVista,1
+"Maze pathfinding (DFS generation, A* AutoSolve)",1
+Mean Absolute Error (MAE),1
+mean Accuracy (mAcc),1
+mean Average Precision (mAP),3
+mean Coverage (mCov),1
+mean Intersection over Union (mIoU),2
+mean IoU (mIoU),1
+Mean L2 Error,1
+Mean Opinion Score (MOS) / human listening tests (naturalness),1
+Mean Opinion Score (MOS) based evaluation,1
+Mean Opinion Score (MOS) listening test,1
+mean recall (mR@k),1
+mean Recall@K (mR@K),1
+Mean Reciprocal Rank for layout ranking,1
+"meanRecall@K (mR@20, mR@50, mR@100)",1
+Median orientation error (degrees),1
+Median position error (meters),1
+Memory Consumption),1
+Mental workload,1
+METEOR,10
+Metric: win/tie/lose proportions,1
+Metrics: Accuracy,1
+Metrics: Claim Recall (CR),1
+Metrics: Exact Match (EM),1
+Metrics: executability rate,1
+Metrics: Fréchet Inception Distance (FID),1
+"Metrics: Oacc, IEacc, IErec",1
+Metrics: objective accuracy (LLM context & intent recognition),1
+"metrics: Precision, Recall, F1, Accuracy, Yes(%) — Hallucination evaluation",1
+Metrics: projected frontal area,1
+"Metrics: Recall@K (R@K) and mean Recall@K (mR@K) with K=20,50,100",1
+Metrics: step count,1
+"Metrics: Success Rate (SR) per skill, Partial SR, Overall SR",1
+MG-VLN (Multi-Goal and Long-Horizon Vision-Language Navigation),1
+Micro Accuracy,1
+Min L2 Error,1
+Mini-Mental State Examination (MMSE),1
+Minimum Matching Distance (MMD),1
+mIoU (base classes) [mIoUB],1
+"mIoU (base/novel) (mIoUB, mIoUN)",1
+mIoU (novel classes) [mIoUN],1
+"Misrank rate broken down by protected attributes (gender, race)",1
+Missing-objects benchmark (tasks with required objects removed),1
+Missionaries and Cannibals problem,1
+Mistake detection,1
+MIT/Tübingen saliency benchmark (MIT saliency benchmark),1
+Mix-and-separate training protocol,1
+MM-Vet,2
+MMBench,1
+"MMBench (including capability metrics LR, AR, RR, FP-S, FP-C, CP)",1
+MMBench (multimodal reasoning splits),1
+MMBench-Chinese,1
+MME,1
+MMLU,1
+MMMU,2
+Model comparison across LLMs (Baichuan2-13B-Chat,1
+Model-level comparative analysis of LLMs,1
+Monaural audio-visual separation (MAVS) pre-training,1
+Monocular Depth Estimation (KITTI supervised evaluation),1
+Monocular depth estimation on KITTI (Eigen split),1
+Monocular depth estimation on NYU Depth V2,1
+Montreal Cognitive Assessment (MoCA),1
+MOS),1
+"Motion planning performance (planning time measured, MoveIt! Task Constructor)",1
+Motion planning timing (mean seconds per plan),1
+Motion trajectory comparison to reference/test split of the in-house dataset (reconstruction error / motion similarity),1
+MP3D-EQA),1
+"MS COCO (text-to-image generation evaluation, FID)",1
+MSE,1
+Multi-agent cooperative navigation tasks (Tasks A–I),1
+multi-center external survival validation),1
+Multi-label / multi-class phenotype classification on MIMIC-III,1
+Multi-modal Distance (MMDist),1
+Multi-object geometric relations (pool ball triangle / X-shape completion),1
+Multi-organ abdominal MRI segmentation (13-organs),1
+"multi-target 3D grounding (Multi3DRefer: F1@0.25, F1@0.5)",1
+Multi-view QA,1
+Multi-view Reconstruction Consistency (MRC),1
+Multimodal interaction / 3D scene interaction (quality/relevance of multimodal responses),1
+Multimodal interaction quality (text/audio/3D) evaluation,1
+Multimodal planning problem specification (PD generation task),1
+Multimodal Relation Extraction (MRE) benchmark (MNRE),1
+Multimodal understanding: MMBench,1
+Multimodal-to-shape,1
+MultiModality (MModality),1
+multiple,2
+Multiple-choice video-game Visual Question Answering (10-category evaluation) — Accuracy,1
+Multisensory captioning,1
+MUSIQ,1
+N,1
+NAND,1
+NASA Task Load Index (NASA-TLX),1
+NASA-TLX (Task Load Index) questionnaire,1
+National influenza forecasting,1
+Natural language mission planning in scene graphs (LTL-based task satisfaction),1
+Natural language prompt-query answering (LLM fine-tuning / qualitative response evaluation),1
+Naturalness and Fluency,1
+Navigation accuracy,1
+Navigation Error (NE),2
+Navigation Instruction Generation (NIG),1
+Navigation metrics: Success and SPL,1
+Navigation success rate,1
+"Navigation target / object grounding in AI2Thor (explicit, implicit, conversational queries)",1
+Navigation),1
+nDTW,1
+NeRF reconstruction quality (rendering comparison vs. input views),1
+NIST TRECVID 2023 Deep Video Understanding (DVU) task (scene-level and movie-level queries),1
+Noise pollution estimation (compared to CABA records),1
+NOR),1
+normalized drag coefficient,1
+Novel View Synthesis (evaluation metrics: PSNR,1
+Novel-objects benchmark (novel object task set),1
+Nr3D,1
+Nr3D (Easy / Hard,1
+Nr3D labels: View-Dependent / View-Independent,1
+Nr3D splits: Easy / Hard,1
+Nr3D/Sr3D: grounding accuracy overall/easy/hard/view-dep/view-indep),1
+NuScenes-QA (outdoor large-scene QA),1
+NuScenes-QA (outdoor QA),1
+Object accuracy,1
+Object affordance inference (accuracy/affordance metrics),1
+"Object and predicate top-k Recall metrics (R@3, R@5) and mean Recall (mR@3, mR@5)",1
+Object classification (A@k),1
+Object classification (accuracy),1
+Object classification (ModelNet40 accuracy),1
+Object detection (YOLOv8 frame-level detection),1
+"Object detection / recognition (precision, recall, F1, accuracy)",1
+Object detection confidence,1
+Object existence detection (binary existence,1
+Object Goal Navigation (evaluated in the Habitat simulator),1
+Object Localization,1
+object recognition for changed objects,1
+Object retrieval,1
+Object search (target search/navigation) evaluation in AI2-THOR simulation and real-world robot trials,1
+Object-goal Navigation (ON) on MP3D/HM3D/RoboTHOR,1
+Object-level reconstruction (metrics computed on manually annotated object areas),1
+Object-match (manual correctness) metric,1
+Object-proposal benchmarks: Instruction implication,1
+Objective behavioral measures (eye-tracking analysis during HMD interaction),1
+"Obstruction detection (accuracy, detection latency)",2
+OCR accuracy (character-level),1
+OCR accuracy (word-level),1
+OCRBench,1
+OCTT,1
+"OffensEval (SemEval-2019 Task 6 / OLID, incl. subtask A)",1
+Ontology evaluation vs. human judgement (precision agreement),1
+Open-set / open-vocabulary 3D semantic segmentation (open-set semantic 3D scene understanding) on ScanNet,1
+"Open-vocabulary / open-world 3D scene understanding evaluation protocols (e.g., B12/N7 split",1
+open-vocabulary / open-world few-shot learning evaluation,1
+"Open-vocabulary 3D instance segmentation (evaluated on ScanNet200, Matterport3D, ScanNet++)",1
+Open-vocabulary 3D instance segmentation (evaluated with hAP50),1
+Open-vocabulary 3D scene segmentation,1
+Open-vocabulary 3D segmentation (comparisons to open-vocabulary baselines),1
+Open-vocabulary 3D semantic segmentation,2
+"Open-vocabulary 3D semantic segmentation (evaluated with hIoU, mIoU)",1
+Open-vocabulary 3D semantic segmentation (ScanNet extended with NYU-40),1
+Open-vocabulary 3D semantic segmentation (ScanNet200),1
+Open-vocabulary instance-oriented navigation (multi-type: demand/semantic/instance-level) evaluation,1
+Open-vocabulary NeRF decomposition (open-vocabulary querying / relevancy scoring),1
+Open-vocabulary spatial search with natural language (spatial/text-query response time),1
+"OpenAI - ada), and vector databases (Pinecone",1
+OpenAI - small,1
+OpenEQA (Embodied Question Answering) — evaluated with GPT-4 LLM-Match,1
+Operability (weight 0.3) — total score out of 10,1
+Oracle Success Rate (OSR),3
+Out-of-Bound (OOB) metric,1
+Out-of-bound rate (percentage of furniture outside floorplan),1
+overall,2
+Overall Preference),1
+overall user experience,1
+Overlap-inter-Stage (OIS),1
+Overlapping PSNR,1
+Paired t-test for statistical significance,1
+Pairwise human preference evaluation (forced-choice with tie) for naturalness of object placement,1
+Panoptic Quality (PQ),1
+"Panoptic Scene Graph (PSG) validation (Recall, Mean Recall)",1
+Panoptic Scene Graph Generation (PSG task),1
+Panoramic image generation evaluation on Matterport3D,1
+"Part segmentation on ShapeNetPart (class mIoU, instance mIoU)",1
+Part-agnostic grasping success rate,1
+Part-specific grasping success rate,1
+PASCAL VOC novel AP@50 (nAP50) on VOC07 test,1
+Patient acceptance,1
+Patient comfort,1
+Patient search / rare-disease identification (Dravet syndrome) on RespondHealth EHR dataset,1
+Patient trust,1
+PCA analysis (latent-space comparison/visualization),1
+Peak Signal-to-Noise Ratio (PSNR),1
+Peak-to-peak current stress (ipp),1
+PEARL benchmark (Placement Evaluation of Augmented Reality ELements),2
+Pearson correlation coefficient analysis,1
+Perceptual studies: Binary-Choice,1
+Perceptual studies: Unary (5-level Likert),1
+Performance metrics: semantic post-processing time,1
+Perplexity,1
+Phase-shift modulation design for Dual Active Bridge (DAB) converter,1
+Photo‑realism evaluation for wide‑angle rendering (reported % improvement),1
+Physical plausibility metric,1
+Physical presence (mediator survey measure),1
+Physical real-time HRI demonstration on Rethink Robotics Sawyer (tennis-ball catching task),1
+"Physical, mental, and temporal task load (subjective measures)",1
+Pick-and-place manipulation (case study),1
+PickObj,1
+Pixel-level AUROC,1
+Pixel-level evaluation (PSNR,1
+Place,1
+Placement Accuracy,1
+PlaceObj,1
+"Planning efficiency metrics (planning time, success rate, path cost)",1
+Planning/validation using Fast Downward,1
+Plausibility Score (MLLM/Gemini-rated 1-4),1
+Point Cloud Quality Assessment (PCQA),1
+Point Fréchet Inception Distance (P-FID),1
+"Point-cloud generation on ShapeNet (unconditional/conditional generation) with metrics: JSD, MMD (MMD-CD, MMD-EMD), Coverage, 1-NNA, Chamfer Distance (CD), Earth Mover's Distance (EMD)",1
+POPE,2
+POPE VQA (Polling-based Object Probing Evaluation) for object-hallucination VQA,1
+Population density estimation (Spearman correlation),1
+Position-wise train/test split (60% train / 40% test by reference points — 30 train / 20 test RPs),1
+"Positional Shift (test protocol across 4 real-world rooms, 20 long-term tasks per room per modification level)",1
+"Positivity scoring of conversational content (Eemotion / Eproperty in [0,1] using GPT-4)",1
+"Post-processing performance metrics (semantic post-processing time, text-query latency, GPU memory usage)",1
+Postlesson assessment (quiz),1
+Posture detection accuracy,1
+Power (W),1
+practicality/viability accuracy (percentage of viable designs),1
+pragmatic and hedonic scales),1
+"pragmatic, hedonic, overall scores)",1
+"Pre-/post-intervention randomized between-subjects design (4 conditions: Future You, Chat, Questionnaire, Control) with statistical evaluation using Shapiro-Wilk, Levene test, ANOVA / Welch ANOVA, Tukey HSD, Kruskal-Wallis and Dunn post-hoc tests",1
+Precision,7
+Precision and Recall,1
+Precision of provided feedback,1
+Precision-Recall / Average Precision curves,1
+precision-recall curves),1
+Precision@k (top-k),1
+"Predicate classification (A@k, mA@k)",1
+"Predicate Classification (PredCls, R@k)",1
+Preliminary user evaluation (usability,1
+Preliminary user evaluation: Usability assessment,1
+Preliminary user study (usability/robustness evaluation),1
+Preliminary user study (usability/robustness) including qualitative interview feedback,1
+Presence / User Immersive Experience (UIX) / participant agreement measures (percentage agreement),1
+Presence Questionnaire (Witmer & Singer),1
+presentation timing,1
+Prior VR / experience and adoption willingness survey,1
+"Procedural efficiency (e.g., time/steps)",1
+Procedural proficiency: pre- and post-simulation knowledge assessments,1
+Procedural retention (knowledge retention after one week),1
+Processing latency / Overall latency (latency reduction %),1
+Program Accuracy (grounding accuracy: Action/Subject/Predicate),1
+Progress,1
+"Prompt evaluation (5 prompt variants, temperature=0, 5 runs)",1
+Prompt-based evaluation (General vs Task-aware prompts),1
+Prompt-based natural language QA on visible buildings (LLM fine-tuned evaluation),1
+Proper granularity,1
+Prototype user study (qualitative survey) for AR subtitle translation,1
+PSNR,1
+Q-Align (Quality Score,1
+QA accuracy,1
+Qualitative comparison vs InstructPix2Pix (text-driven image editing),1
+Qualitative focus‑group evaluation (pilot user study),1
+Qualitative user interviews / feedback,1
+Quasi-experimental control vs. experimental protocol,1
+QueryAttr),1
+Question Answering,1
+Question generation quality (BLEU,1
+Question-answering (QA) performance,1
+Question-answering (tourism/monument QA),1
+"Questionnaire user study with caregivers (n=9, Likert-scale metrics: facial expression intuitiveness, scoring usefulness, warnings, avatar impression, training usefulness, practicality)",1
+R-FVD (reconstruction FVD),1
+"R-Precision (motion retrieval, Top-3)",1
+R2R (instruction-following VLN),1
+R4R) — metrics: Success Rate (SR),1
+"Radiology report generation (evaluated with BLEU, METEOR, ROUGE-L, CIDEr-D)",1
+RAGChecker evaluation,1
+Rall,1
+Rank-5,1
+reading color-coded public transportation signs) conducted in 2 environments per scenario (10 tests total),1
+"Real-time conversation detection evaluation using sound-pressure and silence-duration thresholds (Tv, Ts)",1
+Real-time latency measurement (mean latency in ms),1
+Real-vs-fake image detection (binary classification),1
+Real-world autonomy evaluation on Unitree quadruped (robot autonomy / RL-based locomotion),1
+Real-world battery bolt disassembly on EOL-EVBs (20 bolt types from 3 different battery pack types),1
+Real-world case study: osmAG-based path replanning (qualitative evaluation),1
+"Real-world classification on ScanObjectNN (OBJ-BG, OBJ-ONLY, PB-T50-RS variants)",1
+Real-world robot navigation experiments,1
+RealWorldQA,1
+Recall,9
+Recall@10,1
+Recall@10 (view image-to-caption retrieval),1
+Recall@50,1
+Recall@k,1
+Recall@K,1
+"Recall@K (R@20, R@50, R@100)",1
+Recommendation metrics: Recall@1,1
+Reducing cognitive overloading,1
+ReferIt3D evaluation protocol for 3D object grounding (metrics: grounding accuracy,1
+ReferIt3D view-dependence (SR3D) accuracy (overall and view-dependent),1
+"Referred object localization / detection (Acc@0.25, Acc@0.5)",1
+Regional influenza forecasting (ILI prediction),1
+relation,1
+Relation accuracy (ACC) (relation-consistency with text),1
+Relation Reasoning (RR),1
+Relationship extraction,1
+Relationship-guided 3D Instance Segmentation (new task evaluated on ScanNet++),1
+relevance to story,1
+Reliability,1
+Remote Grounding Success (RGS),1
+Remote Sensing Image Captioning (RSIC),1
+Remote Sensing Image Change Captioning (RSICC),2
+Remote Sensing Image Change Detection (RSICD),1
+Remote Sensing Image Retrieval with Text Feedback (RSIR-TF),1
+Report quality evaluation (diversity,1
+Reproducibility measured with Fleiss' Kappa,1
+Response relevance (reported % improvement),1
+"Resume–Job Description similarity evaluation (TP/FP/FN, Precision)",1
+Retrieval (Top-k / Recall@k),1
+"Retrieval metrics (Recall@K, e.g., top-10 / R@1, R@5, R@10)",1
+Retrieval metrics: Rank-1,1
+"Retrieval recall (e.g., recall / recall@K)",1
+REVERIE,2
+REVERIE (remote object grounding VLN),1
+REVERIE (single-goal high-level VLN / Remote Grounding),1
+REVERIE remote object grounding task,1
+Revision,1
+RGSPL,1
+RGSPL (RGS penalized by path length),1
+RMSE,2
+ROBOSPATIAL-Home,1
+ROBOSPATIAL-Val,1
+Robot task execution evaluation on Fetch mobile manipulator (task completion / TAP rule execution),1
+Robotics manipulation / object rearrangement (language-guided robot manipulation),1
+Robustness evaluations: Dropping Reference Points (varying RP drop rate) and Dropping Access Points (varying AP drop rate),1
+Robustness to anatomical variation,1
+ROI-level Object Classification,1
+Root Mean Square Error (RMSE) of co-occurrence coefficient,1
+Rosenberg Self-Esteem Scale,1
+ROUGE,4
+ROUGE),1
+ROUGE-L,3
+ROUGE-L),1
+Rpart,1
+Rplan,1
+Rsyntax,1
+Runtime / inference time measurements (overall and per-component),1
+Runtime per scene graph (s/scene),1
+Runtime/latency measurement (average response time),1
+"S3DIS: B8/N4, B6/N6)",1
+Safety (collision rate via Rs),1
+SafetyDetect benchmark (household anomaly detection),1
+SayCan tasks (18 tasks adopted from SayCan),1
+Scale-Invariant Logarithmic Loss (SiLog) [used as training/evaluation metric],1
+ScanQA (3D QA),1
+ScanQA (3D question answering),1
+ScanQA (3D spatial question answering) — evaluated with Exact Match (EM@1),1
+ScanQA (3D-VQA),1
+ScanRefer (3D visual grounding / 3D object localization),1
+ScanRefer splits: Unique / Multiple,1
+Scene Description Benchmark (sensor interpretation → scene description) evaluated via LLM evaluator and human scores across five metrics: Specificity,1
+Scene Description Benchmark / Sensor Interpretation & Visualization Benchmark (evaluated with five metrics: Specificity,1
+Scene generation from floor plans,1
+Scene Graph Accuracy - SGA),1
+Scene Graph Anticipation (SGA),1
+"Scene Graph Classification (SGCls, R@k)",1
+Scene Graph generation,1
+"Scene Graph Generation (Panoptic Scene Graph Generation) — evaluated with Recall@K (R@20, R@50, R@100) and mean Recall@K (mR@20, mR@50, mR@100)",1
+Scene Graph Generation (SGG),2
+"Scene phases evaluated: potential danger (case1), early-stage fire (case2), development-stage fire (case3)",1
+Scene Production Quality (quality/fidelity of generated 3D AR scenes,1
+Scene Production Quality evaluation of generated AR/3D scenes (qualitative/LLM+human assessment),1
+Scene text manipulation / editing,1
+Scene Text Recognition (STR) evaluation on IIIT5K,1
+Scene text recognition (word-level recognition),1
+Scene update time),1
+Scene-aware Human-Scene Interaction (HSI) generation/evaluation on HUMANISE/PROX,1
+Scene-graph link prediction (target localization) on ScanNet test split and AI2-THOR,1
+Scene-level Panoptic Quality (PQscene),1
+Scene-level reconstruction,1
+SceneCraft,1
+SceneScape) using each method's camera-trajectory setup,1
+"ScienceQA (multimodal science question-answering, multiple-choice VQA)",1
+ScienceQA-Img,2
+"Screen summarization (Screen2words) - BLEU, CIDEr",1
+SDTW,1
+"SDXL evaluation: image-to-image generation of bioinspired patterns followed by binary conversion → SVG → extrusion → STL and FFF 3D‑printing compatibility (success rate of usable outputs, dimensional fidelity vs. theoretical values, qualitative defect assessment)",1
+Search efficiency curve,1
+SEED-Bench (spatial & temporal comprehension: SEED-S / SEED-T),1
+SEED-Image,1
+SEEDBench,1
+"SEEDBench (perception and higher-order reasoning splits, e.g., Instance Identification/Attributes/Scene Understanding)",1
+seen/unseen object and predicate evaluation,1
+Segmentation evaluation (mean IoU),1
+selecting ripe fruits,1
+Self-Reflection and Insight Scale,1
+Semantic consistency metric,1
+Semantic Extraction Accuracy (SEA) — F1 over extracted scene tuples,1
+Semantic instance segmentation,1
+Semantic interactive object search (interactive object search),1
+Semantic Load Balancer latency,1
+Semantic Load Balancer throughput,1
+Semantic search and planning for robotic navigation (task types: navigation queries with negation and with numbers),1
+Semantic similarity evaluation using cosine similarity (LLM summary vs. structured spatial descriptions),1
+"Semantic Textual Similarity (STS) using a cross-encoder, 0–5 similarity scale",1
+Semantic-level evaluation (BLIP → BERT embeddings compared by Cosine Similarity and BLEU),1
+Semi-structured interviews (qualitative evaluation),1
+"Semi-structured interviews (qualitative evaluation, n=21)",1
+Sense of Space,2
+Sentence-BERT (sBERT) similarity metric,2
+SGG analyses w.r.t. number of hyperedges,1
+Shape completion,1
+Shape editing,1
+Shape reasoning,1
+Shape-to-text (shape captioning),1
+"Shot protocols: K=1,2,3,5,10 for VOC and K=1,2,3,5,10,30 for COCO",1
+Shot Realization Consistency (SRC) — normalized geometric deviation of camera parameters,1
+sim2real evaluation (pretrain on DyS2Change → fine-tune/test on real-world SUNRGBD2Change),1
+Similarity,1
+Simulation and real-world validation,1
+Simulation-based evaluation in MetaDrive (three extended driving scenarios),1
+Simulator Sickness Questionnaire (SSQ),1
+Single-image novel view synthesis (evaluated on DTU MVS),1
+Single-step editing (scaled Chamfer Distance),1
+Single-view QA,1
+situated 3D QA (SQA3D: Exact Match),1
+Situation Grounding / Situation-aware Reasoning,1
+Six-week exploratory user study with 5 participants,1
+SLR-Acc (sign-language recognition accuracy using a pretrained I3D),1
+Social presence (mediator survey measure),1
+Soft-switching range,1
+solution path),1
+SOON,1
+SOON (object-focused VLN),1
+Sound Description Generation (audio captioning),1
+Spatial affordance prediction,1
+Spatial compatibility (binary fit) tasks,1
+Spatial configuration (binary relation) tasks,1
+Spatial context (point-prediction) tasks,1
+Spatial relation validation set on COCO (Accuracy),1
+Spatial relationship prediction,1
+Spatial search with natural language (AR demo),1
+Spatial Visual Question Answering (qualitative and quantitative spatial VQA / spatial VQA tasks),1
+SpatialBot,1
+Spatio-visual range (viewpoint) queries,2
+Speaker similarity evaluation (subjective similarity / speaker-similarity tests),1
+"Spelling tests (pre-test, immediate post-test, delayed post-test / 1-week retention)",1
+SPICE,3
+SPL,3
+"splits/categories: Overall, Easy, Hard, View-Dependent, View-Independent)",1
+SQA3D (3D-VQA),1
+SQA3D evaluated with Exact Match (EM) and EM-R),1
+Sr3D),1
+SSIM,4
+Stability (recall rate),1
+Standardized task completion metrics,1
+State Optimism Measure,1
+Statistical evaluation protocols: independent t-tests and ANOVA,1
+Statistical evaluation: ANOVA / Welch's ANOVA (with Hommel correction),1
+Statistical significance testing (paired t-test),1
+Statistical similarity metrics: KL Divergence,1
+Stratified 10-fold cross-validation (on training data),1
+Style loss (MSE / MAE) for style similarity,1
+Subjective evaluation metrics: immersion,1
+Subjective human evaluation protocol (Pronunciation Accuracy,1
+Subjective listening evaluation (human/listening tests),1
+Subjective questionnaires (user-centric evaluation),1
+Subjective realism rating,1
+Subjective user experience rating (mean 8.5/10),1
+Subset evaluations: ScanRefer (Unique / Multiple),1
+Subtask accuracy,1
+Subtask Success Rates (Pick-up,1
+Success Rate (SR),3
+Success rate (VIMA),1
+success rate on test sets),1
+Success Rate weighted by Path Length (SPL),1
+success rate),1
+Success weighted by Path Length (SPL),4
+Survival prediction / survival analysis (Cox Proportional Hazards / CoxPH loss,1
+SVT,1
+SVT-Perspective (SVTP),1
+Swarm shape recognition task (based on Baza et al. methodology),1
+Syntactic validation using VAL,1
+system interactivity score),1
+System performance metrics (Average Response Time,1
+System Usability Scale (SUS),4
+t-SNE clustering metrics (Silhouette Coefficient,1
+T2I-CompBench,1
+"Table detection / document table detection (PubLayNet, PubTables1M, ICDAR2019 Modern) - dataset-specific detection metrics (table detection)",1
+Task 1: Move all boxes to the center of the circle,1
+Task 2: floating box with avatar sitting/moving,1
+Task 2: Move all small objects to the center of the circle,1
+Task 3: free behavior editing),1
+Task 3: Move all green objects to the center of the circle,1
+Task accuracy,1
+Task completion accuracy for language‑command editing (categories: Deletion,1
+Task completion rate,1
+Task completion success (5-point Likert scale),1
+Task completion time,1
+task completion time,1
+Task completion time (completion-time reduction),1
+Task completion time (time-to-complete each task),1
+Task decomposition,1
+Task effectiveness (user study-based effectiveness),1
+task success rate,1
+Task types evaluated: Question,1
+"Task variants V1.1, V1.2, V2.1, V2.2",1
+"Technical performance metrics (frame rate stability, rendering accuracy, interaction latency measured via Unity profiling)",1
+"Temporal Grounding (Charades-STA) — R@1 at IoU thresholds (e.g., IoU=0.5, IoU=0.7)",1
+Temporal similarity: Dynamic Time Warping (DTW) Distance,1
+test unseen,1
+Text Alignment score,1
+Text entry efficiency (speed/efficiency gains),1
+text query response time,1
+Text Question Answering (TQA) task,1
+Text transcription,1
+Text-based image editing (evaluated on StyleCLIP / InstructPix2Pix),1
+Text-based vehicle retrieval (CityFlow-NL benchmark),1
+Text-conditioned (text-to-3D) generation,1
+Text-conditioned 3D indoor scene generation,1
+Text-goal Navigation (TN) on HM3D,1
+Text-guided 3D object generation,1
+Text-guided Video Completion (TVC) — TVPrediction / TVRewind / TVInﬁlling,1
+Text-to-3D face generation (text-to-3D),1
+"Text-to-HOI generation (evaluation protocol from [15,41])",1
+Text-to-Image / Layout-to-Image generation,1
+Text-to-Image Generation,1
+"Text-to-motion generation on HumanML3D (metrics: R-Precision, FID, MultiModal Distance, Diversity, MultiModality, Top-k)",1
+Text-to-shape,1
+Text-to-video generation (MSR-VTT),1
+TextVQA,2
+Thematic qualitative analysis,1
+Three-task online user study protocol on Cluster (Task 1: create high-jump object,1
+Throughput/latency comparison vs Redis-based baseline,1
+TIFA (text-to-image faithfulness via VQA),1
+TIFA score,1
+Token usage,1
+Tool use,1
+Top-1 Accuracy,1
+Top-1 accuracy (Acc),1
+Topological path-planning (exact path sequence match,1
+Total Error Rate (TER),1
+Total inference Time),1
+TRAC aggression classification (OAG/CAG/NAG levels),1
+Training objective metrics: ELBO (reconstruction loss + KL divergence),1
+Training speed,1
+Training time comparison (Nerfacto vs SplatFacto),1
+Training-example relevance probability (back-tracing) evaluation,1
+Trajectory Length (TL),3
+Trajectory Summarization,1
+Transient logic functionality simulation of standard cells (Inverter,1
+Triplet prediction (A@k),1
+True positive / false positive / false negative rates (per-anomaly TPR/FPR),1
+TruthfulQA,2
+Two user studies (audiobook mode vs picture mode),1
+Uber-Text — metric: word accuracy,1
+UEQ (User Experience Questionnaire),1
+UEQ-S (User Experience Questionnaire - Short,2
+UI referential expression classification (RefExpcls) - Accuracy,1
+UI referential expression grounding (RefExp candidate-free) - grounding/localization metrics,1
+ULIP (ULIP-T / ULIP-I),1
+Unbiased Scene Graph Generation metrics (mean Recall@K),1
+Unconditional video generation (UCF-101),1
+Usability,1
+Usability evaluation (user satisfaction questionnaire,1
+User engagement evaluation,1
+user engagement),1
+"User experience 5-point Likert-scale ratings (interest, realism, ease of use, likelihood to recommend)",1
+User Experience Questionnaire (UEQ),1
+User experience survey (engagement/interest/effectiveness/motivation ratings),1
+User Preference Score (UPS) — 5-point Likert paired comparisons (ours vs baselines),1
+User satisfaction (survey/percentage),1
+User satisfaction rate,1
+User satisfaction ratings (surveys/interviews),1
+User studies (Layout Coherence,1
+User study,1
+User study (14 participants),1
+User study (human evaluation),1
+User study (Likert-scale evaluation of Aesthetics,1
+User study (Likert-scale) evaluations: Aesthetics,1
+User study / qualitative evaluation with DHH participants,1
+User study / subjective (perceptual) evaluation,1
+"User study / survey evaluation (10 participants) measuring engagement, interactivity, effectiveness",1
+User study / usability evaluation (15 participants),2
+"User study evaluation (20 participants, 10 predefined scenarios) using qualitative metrics: Conciseness",1
+User study for dataset label validation,1
+User study for dataset labeling (human agreement validation),1
+User study with 5 scenario tasks (identifying traffic lights,1
+Utilization,2
+Valid-placement rate (percentage of placements in annotated valid regions),1
+Validation Loss,1
+Value (weight 0.3),1
+Vehicle aerodynamic design optimization (minimize projected frontal area / drag),1
+Video Captioning (VC),1
+Video Character Social Relationship Recognition (VCSRR),1
+Video inﬁlling following RaMViD protocol (UCF-101),1
+Video prediction (BAIR),1
+Video QA,1
+Video Question Answering (VQA),1
+View change,1
+View-Dependent (VD) / View-Independent (VI),1
+View-Dependent / View-Independent),1
+ViLT (Concept Accuracy),1
+"VIMA-Bench (robot manipulation, 4-level success evaluation protocol)",1
+Virtual reality procedural building design task (CA vs GUI comparison),1
+Virtual Try-On (exemplar-based virtual try-on),1
+VirtualHome procedural task evaluation (12 standard procedural task types),1
+Visibility evaluation using HDoV-tree (via random bounding-rectangle query protocol),1
+Visibility Score,1
+Vision-and-Language Navigation (R2R,1
+Vision-and-Language Navigation (VLN) benchmarks: R2R,1
+Vision-and-Language Navigation / Remote Referring Expression task,1
+"Vision-language comprehension benchmarks (evaluated on NoCaps, Flickr30K, VQA, GQA, OKVQA, VizWiz, MME, SEEDBench, POPE)",1
+Vision-language localization,1
+Visual Captioning (Image Captioning on MSCOCO),1
+Visual CLIP similarity (CLIP-Vis),1
+Visual Entailment (SNLI-VE) - Accuracy,1
+Visual Grounding / Referring Expression (Acc@0.5),1
+Visual literacy assessment benchmark (authors' collected split used for evaluation),1
+Visual Question Answering (VQA),2
+Visual Question Answering (VQA) task,1
+Visual Question Answering (VQA) — GQA benchmark (Train/Validation/Test-dev),1
+Visual Question Answering - Accuracy (official evaluation server),1
+Visual reasoning (CLEVR),1
+Visual relationship classification (test sets from Visual Genome and Open Images),1
+VQA (standard VQA benchmark),1
+"VQA 2.0 open-ended evaluation (Yes/No, Number, Other, All)",1
+"VQA accuracy metric (accuracy = min(#humans_agreed_with_model_answer/3, 1))",1
+VQA v2,1
+VQAv2,1
+"VR physical interaction demos (grabbing, dragging, shooting)",1
+Wasserstein Distance,1
+Water Jug problem,1
+WavLM-based objective speaker similarity evaluation,1
+Weakly-Supervised Scene Graph Generation (WSSGG) / Scene Graph Generation (SGG),1
+Web page colorization (structural element color-style estimation),1
+Web VQA (WebSRC) - Exact Match,1
+weighted Coverage (mWCov),1
+Wepos,1
+WHOOPS! (Compositional VQA),1
+"Widget captioning - BLEU, CIDEr",1
+Wine label recognition (recognition accuracy),1
+WinoGender,1
+Winogrande,1
+"Winoground (text score, image score, group score)",1
+"Within-subject comparative user study protocol (LLM-based agent vs proposed system, 12 participants, 5 minutes per condition, randomized order)",1
+"Within-subject comparative VR user study (LLM-based agent vs proposed system, 5 min per condition)",1
+Word Error Rate (WER),2
+Word Rate / Throughput,1
+Word-level accuracy (%),1
+Word-level Sign Language Production (conditional SLP),1
+Words per minute (WPM),1
+WOST,1
+XR-EmbodiedPlanning,2
+XR-QA-S (challenge subset),1
+XR-QA-S subset),1
+XR-Scene (cross-room benchmark: XR-QA,1
+XR-Scene (XR-QA,1
+XR-SceneCaption,1
+XR-SceneCaption),1
+Zero-shot / cross-dataset domain transfer (ScanNet -> S3DIS),1
+Zero-shot 3D model classification,1
+Zero-shot 3D recognition/segmentation,1
+Zero-shot 3D Visual Question Answering (3D-QA) transfer,1
+Zero-shot 6-DoF object rearrangement (multi-task tabletop and 6-DoF),1
+Zero-shot evaluation,1
+Zero-shot evaluation protocol,1
+Zero-shot evaluation protocol (non-privileged baselines) with 60s prediction horizon,1
+"Zero-shot generalization evaluation (trained on KITTI-360, tested on DDAD)",1
+Zero-shot human-scene interaction synthesis (comparison to GenZI),1
+Zero-shot Image Captioning,1
+Zero-shot instruction-based image editing,1
+Zero-shot Object Navigation (ObjectNav) on NOVELTYTHOR,1
+zero-shot open-vocabulary 3D visual grounding,1
+Zero-shot part segmentation,1
+Zero-shot semantic segmentation,1
+Zero-shot shape classification (accuracy),1
+Zero-shot text-to-image generation,1
+Zero-shot text-to-speech (TTS),1
+Zero-shot voice conversion (VC),1
+Zero-voltage-switching (ZVS) achievement,1

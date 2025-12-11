@@ -1,0 +1,31 @@
+Dataset,Paper_Count,Mean_Citations,Median_Citations,Total_Citations
+Room-to-Room (R2R),3,55.33,82.0,166
+ImageNet,4,50.0,14.0,200
+Sr3D,10,46.1,62.5,461
+Nr3D,17,33.76,18.0,574
+Objaverse,4,33.5,27.5,134
+ScanRefer,27,31.44,18.0,849
+Scan2Cap,4,23.75,10.0,95
+SQA3D,4,23.5,9.5,94
+S3DIS,6,23.33,1.5,140
+ScanQA,12,21.33,2.0,256
+ScanNet,32,21.09,4.5,675
+ScanNet200,5,18.2,18.0,91
+3DSSG,4,15.25,14.5,61
+nuScenes,5,13.2,4.0,66
+R2R,4,11.0,10.0,44
+COCO-Text,3,10.0,13.0,30
+Visual Genome,6,9.67,0.5,58
+REVERIE,6,8.33,4.5,50
+ScanNetV2,4,7.5,1.0,30
+Matterport3D,10,7.5,3.0,75
+NYU Depth Dataset,3,6.67,8.0,20
+ShapeNet,3,6.0,5.0,18
+HM3D,5,5.2,5.0,26
+GQA,6,1.33,0.5,8
+POPE,3,1.0,1.0,3
+3RScan,4,1.0,0.5,4
+3D-FRONT,3,0.67,0.0,2
+wolf,4,0.5,0.5,2
+garden,4,0.5,0.5,2
+sofa,4,0.5,0.5,2

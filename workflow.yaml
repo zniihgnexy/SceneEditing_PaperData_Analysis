@@ -1,0 +1,52 @@
+version: 1
+name: citation_count_pipeline
+description: >
+  Batch pipeline to collect citation counts for a folder of papers.
+  Prioritizes DOI-based lookups; falls back to title search. Aggregates counts
+  from OpenAlex, Semantic Scholar, and Crossref, and writes a CSV.
+
+inputs:
+  - input_dir: path to a directory of PDFs (or a CSV with 'title'/'doi' columns)
+  - pattern: optional filename pattern with tokens {author} {year} {title}
+             e.g., "{author} - {year} - {title}.pdf"
+  - out_file: output CSV path (default: citations.csv)
+
+order_of_operations:
+  - Extract candidates:
+      - If input is a directory:
+          - Parse filenames using 'pattern' if provided to guess title/year.
+          - Read first 2–3 pages of each PDF and regex-scan for DOI (10.XXXX/...).
+          - Attempt to read embedded PDF metadata (Title) if available.
+      - If input is a CSV:
+          - Load rows; prefer DOI; otherwise title.
+  - Resolve identifiers:
+      - If DOI found:
+          - Query OpenAlex: GET https://api.openalex.org/works/doi:{DOI}
+          - Query Semantic Scholar: GET https://api.semanticscholar.org/graph/v1/paper/DOI:{DOI}?fields=citationCount,title,year,externalIds
+          - Query Crossref: GET https://api.crossref.org/works/{DOI}
+      - Else if arXiv ID found:
+          - Query OpenAlex: GET https://api.openalex.org/works/arxiv:{ID}
+          - Query Semantic Scholar: GET https://api.semanticscholar.org/graph/v1/paper/ARXIV:{ID}?fields=citationCount,...
+      - Else (title fallback):
+          - OpenAlex search: GET https://api.openalex.org/works?search=TITLE&per-page=5
+          - Semantic Scholar search: GET https://api.semanticscholar.org/graph/v1/paper/search?query=TITLE&limit=5
+          - Crossref search: GET https://api.crossref.org/works?query.bibliographic=TITLE&rows=5
+      - Use fuzzy title normalization (lowercase, strip punctuation/extra spaces) to match.
+  - Consolidate:
+      - Prefer Semantic Scholar 'citationCount' when available.
+      - Else prefer OpenAlex 'cited_by_count'.
+      - Else fall back to Crossref 'is-referenced-by-count'.
+      - Record all sources + counts + IDs.
+  - Output:
+      - citations.csv with columns:
+        [file,title,year,doi,arxiv_id,openalex_id,openalex_citations,semanticscholar_citations,crossref_is_referenced_by,best_estimate,source_used]
+      - unmatched.csv listing items needing manual review.
+
+rate_limits_and_retries:
+  - Respect ~1 req/sec per API (sleep between calls).
+  - Semantic Scholar Graph API: free tier ~100 req/5 min (subject to change).
+  - Use exponential backoff (HTTP 429/5xx).
+
+manual_review_loop:
+  - Open unmatched.csv and fill missing 'doi' or corrected 'title' into manual_corrections.csv.
+  - Re-run the script with --manual_csv manual_corrections.csv to update counts.

@@ -1,0 +1,5 @@
+Validation_Type,Paper_Count,Mean_Citations
+With Dataset & Benchmark,285,12.03
+With Dataset Only,6,3.33
+With Benchmark Only,36,5.5
+Neither,33,2.76

@@ -1,0 +1,76 @@
+Category,Paper_ID,Title,Year,Citations
+SR-1,P219,Change-Agent: Toward Interactive Comprehensive Remote Sensing Change Interpretation and Analysis,2024,293
+TI-1,P219,Change-Agent: Toward Interactive Comprehensive Remote Sensing Change Interpretation and Analysis,2024,293
+SR-5,P219,Change-Agent: Toward Interactive Comprehensive Remote Sensing Change Interpretation and Analysis,2024,293
+AD-9,P219,Change-Agent: Toward Interactive Comprehensive Remote Sensing Change Interpretation and Analysis,2024,293
+SE-6,P219,Change-Agent: Toward Interactive Comprehensive Remote Sensing Change Interpretation and Analysis,2024,293
+TI-3,P133,LERF: Language Embedded Radiance Fields,2023,216
+AD-2,P133,LERF: Language Embedded Radiance Fields,2023,216
+SE-6,P133,LERF: Language Embedded Radiance Fields,2023,216
+AD-9,P133,LERF: Language Embedded Radiance Fields,2023,216
+SR-3,P133,LERF: Language Embedded Radiance Fields,2023,216
+SR-1,P359,Towards Universal Fake Image Detectors that Generalize Across Generative Models,2023,171
+SE-6,P359,Towards Universal Fake Image Detectors that Generalize Across Generative Models,2023,171
+AD-8,P359,Towards Universal Fake Image Detectors that Generalize Across Generative Models,2023,171
+AD-1,P359,Towards Universal Fake Image Detectors that Generalize Across Generative Models,2023,171
+TI-3,P359,Towards Universal Fake Image Detectors that Generalize Across Generative Models,2023,171
+AD-2,P147,ScanQA: 3D Question Answering for Spatial Scene Understanding,2022,104
+SR-2,P147,ScanQA: 3D Question Answering for Spatial Scene Understanding,2022,104
+TI-3,P147,ScanQA: 3D Question Answering for Spatial Scene Understanding,2022,104
+AD-6,P147,ScanQA: 3D Question Answering for Spatial Scene Understanding,2022,104
+AD-2,P176,3DVG-Transformer: Relation Modeling for Visual Grounding on Point Clouds,2021,99
+AD-6,P176,3DVG-Transformer: Relation Modeling for Visual Grounding on Point Clouds,2021,99
+SR-2,P176,3DVG-Transformer: Relation Modeling for Visual Grounding on Point Clouds,2021,99
+SR-3,P185,NeRDi: Single-View NeRF Synthesis with Language-Guided Diffusion as General Image Priors,2023,97
+SR-1,P185,NeRDi: Single-View NeRF Synthesis with Language-Guided Diffusion as General Image Priors,2023,97
+AD-1,P185,NeRDi: Single-View NeRF Synthesis with Language-Guided Diffusion as General Image Priors,2023,97
+SR-5,P201,PLA: Language-Driven Open-Vocabulary 3D Scene Understanding,2023,93
+SR-2,P163,A Comprehensive Survey of 3D Dense Captioning: Localizing and Describing Objects in 3D Scenes,2024,93
+AD-6,P201,PLA: Language-Driven Open-Vocabulary 3D Scene Understanding,2023,93
+AD-1,P163,A Comprehensive Survey of 3D Dense Captioning: Localizing and Describing Objects in 3D Scenes,2024,93
+SR-5,P152,Structured Scene Memory for Vision-Language Navigation,2021,82
+AD-9,P167,InstanceRefer: Cooperative Holistic Understanding for Visual Grounding on Point Clouds through Instance Multi-level Contextual Referring,2021,79
+SR-3,P035,FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects,2024,46
+TI-1,P214,Generation of Asset Administration Shell With Large Language Model Agents: Toward Semantic Interoperability in Digital Twins in the Context of Industry 4.0,2024,44
+AD-4,P214,Generation of Asset Administration Shell With Large Language Model Agents: Toward Semantic Interoperability in Digital Twins in the Context of Industry 4.0,2024,44
+SR-6,P243,"Unified-IO 2: Scaling Autoregressive Multimodal Models with Vision, Language, Audio, and Action",2024,43
+AD-3,P154,RegionPLC: Regional Point-Language Contrastive Learning for Open-World 3D Scene Understanding,2024,41
+SE-5,P007,Editable Scene Simulation for Autonomous Driving via Collaborative LLM-Agents,2024,37
+AD-3,P007,Editable Scene Simulation for Autonomous Driving via Collaborative LLM-Agents,2024,37
+SE-2,P007,Editable Scene Simulation for Autonomous Driving via Collaborative LLM-Agents,2024,37
+TI-2,P343,HoloAssist: an Egocentric Human Interaction Dataset for Interactive AI Assistants in the Real World,2023,29
+SE-3,P251,Prompt-Free Diffusion: Taking “Text” Out of Text-to-Image Diffusion Models,2024,25
+SE-1,P288,High-fidelity 3D Face Generation from Natural Language Descriptions,2023,24
+SE-4,P288,High-fidelity 3D Face Generation from Natural Language Descriptions,2023,24
+SE-3,P288,High-fidelity 3D Face Generation from Natural Language Descriptions,2023,24
+AD-4,P033,Bootstrapping Interactive Image - Text Alignment for Remote Sensing Image Captioning,2024,21
+AD-3,P209,WorDepth: Variational Language Prior for Monocular Depth Estimation,2024,20
+SR-6,P209,WorDepth: Variational Language Prior for Monocular Depth Estimation,2024,20
+AD-7,P244,Fine-grained Audible Video Description,2023,17
+SR-6,P244,Fine-grained Audible Video Description,2023,17
+AD-7,P285,Vision-Based Detection of Guitar Players' Fingertips Without Markers,2007,17
+SE-5,P291,Tell Me What Happened: Unifying Text-guided Video Completion via Multimodal Masked Video Generation,2023,16
+SE-5,P299,DreamCodeVR: Towards Democratizing Behavior Design in Virtual Reality with Speech-Driven Programming,2024,15
+SE-1,P299,DreamCodeVR: Towards Democratizing Behavior Design in Virtual Reality with Speech-Driven Programming,2024,15
+TI-2,P299,DreamCodeVR: Towards Democratizing Behavior Design in Virtual Reality with Speech-Driven Programming,2024,15
+SE-3,P242,Auffusion: Leveraging the Power of Diffusion and Large Language Models for Text-to-Audio Generation,2024,14
+TI-2,P349,The Integration of ChatGPT With the Metaverse for Medical Consultations,2024,12
+SE-2,P204,GenZI: Zero-Shot 3D Human-Scene Interaction Generation,2024,12
+AD-5,P349,The Integration of ChatGPT With the Metaverse for Medical Consultations,2024,12
+SE-7,P137,MultiPLY: A Multisensory Object-Centric Embodied Large Language Model in 3D World,2024,12
+SE-2,P141,Dream2Real: Zero-Shot 3D Object Rearrangement with Vision-Language Models,2024,10
+AD-4,P111,Revolutionizing Battery Disassembly: The Design and Implementation of a Battery Disassembly Autonomous Mobile Manipulator Robot(BEAM-1),2024,9
+AD-7,P351,AIsop: Exploring Immersive VR Storytelling Leveraging Generative AI,2024,9
+SE-1,P316,FlockGPT: Guiding UAV Flocking with Linguistic Orchestration,2024,9
+TI-1,P084,Advancing Multimodal Large Language Models in Chart Question Answering with Visualization-Referenced Instruction Tuning,2025,9
+AD-5,P081,SeeWay: Vision-Language Assistive Navigation for the Visually Impaired,2022,8
+SE-7,P339,"Future You: A Conversation with an AI-Generated Future Self Reduces Anxiety, Negative Emotions, and Increases Future Self-Continuity",2024,8
+SE-4,P199,OpenAnnotate3D: Open-Vocabulary Auto-Labeling System for Multi-modal 3D Data,2024,7
+AD-8,P296,ViDDAR: Vision Language Model-Based Task-Detrimental Content Detection for Augmented Reality,2025,7
+AD-8,P309,ViDDAR: Vision language model-based Task-Detrimental content Detector for Augmented Reality,2025,7
+AD-5,P311,Natural Multimodal Fusion-Based Human–Robot Interaction: Application With Voice and Deictic Posture via Large Language Model,2025,6
+SE-4,P009,Discovering and Mitigating Biases in CLIP-based Image Editing,2024,6
+SE-7,P260,Supporting Text Entry in Virtual Reality with Large Language Models,2024,5
+SR-4,P332,Enhancing Patient Acceptance of Robotic Ultrasound through Conversational Virtual Agent and Immersive Visualizations,2025,3
+SR-4,P156,OpenCity3D: What do Vision-Language Models Know About Urban Environments?,2025,3
+SR-4,P026,Navigating the World with an Intelligent Tourist Guide Using Generative AI,2024,3

@@ -1,0 +1,81 @@
+{
+  "total_papers": 360,
+  "pe_category_distribution": {
+    "perception_only": 0.7055555555555556,
+    "editing_only": 0.175,
+    "both": 0.11944444444444445
+  },
+  "temporal_changes": {
+    "perception_only": -0.3255445795339412,
+    "editing_only": 0.19155268490374874,
+    "both": 0.1339918946301925
+  },
+  "top_archetypal_triples": [
+    {
+      "SR_dom": "SR-5",
+      "TI_dom": "TI-3",
+      "AD_dom": "AD-2",
+      "count": 69
+    },
+    {
+      "SR_dom": "SR-5",
+      "TI_dom": "TI-2",
+      "AD_dom": "AD-6",
+      "count": 41
+    },
+    {
+      "SR_dom": "SR-1",
+      "TI_dom": "TI-3",
+      "AD_dom": "AD-1",
+      "count": 31
+    }
+  ],
+  "cramers_v_associations": [
+    {
+      "Pair": "TI_dom \u00d7 AD_dom",
+      "Cramers_V": 0.5312289912387598
+    },
+    {
+      "Pair": "SR_dom \u00d7 AD_dom",
+      "Cramers_V": 0.30333529452187435
+    },
+    {
+      "Pair": "SR_dom \u00d7 TI_dom",
+      "Cramers_V": 0.1534970608442735
+    }
+  ],
+  "citation_uplift_infrastructure": [
+    {
+      "Variable": "has_dataset",
+      "Coefficient": -0.3439045479586939,
+      "Std_Error": 0.17888584469009086,
+      "P_Value": 0.05538302439165351,
+      "CI_Lower": -0.6957705825000793,
+      "CI_Upper": 0.007961486582691524
+    },
+    {
+      "Variable": "has_benchmark",
+      "Coefficient": 0.24623056355636577,
+      "Std_Error": 0.23273648330189273,
+      "P_Value": 0.2908178190383688,
+      "CI_Lower": -0.21155894804203665,
+      "CI_Upper": 0.7040200751547682
+    },
+    {
+      "Variable": "num_datasets_capped",
+      "Coefficient": 0.05405869854898992,
+      "Std_Error": 0.0351657449484873,
+      "P_Value": 0.1251638154645022,
+      "CI_Lower": -0.015111845650046994,
+      "CI_Upper": 0.12322924274802682
+    },
+    {
+      "Variable": "num_benchmarks_capped",
+      "Coefficient": -0.002432401540636727,
+      "Std_Error": 0.031014079499816057,
+      "P_Value": 0.9375331220076304,
+      "CI_Lower": -0.06343667601219892,
+      "CI_Upper": 0.05857187293092547
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+Metric,Value
+Total Papers,360.0
+Unique Datasets,676.0
+Unique Benchmarks,1385.0
+Avg Datasets per Paper,2.58
+Avg Benchmarks per Paper,4.28
+% Papers with Datasets,80.8
+% Papers with Benchmarks,89.2
+Top 10 Dataset Coverage (%),14.2
+Top 10 Benchmark Coverage (%),5.0
+Single-Use Datasets,582.0
+Widely-Shared Datasets (5+ papers),13.0
+Single-Use Benchmarks,1307.0
+Widely-Shared Benchmarks (5+ papers),10.0
+Dataset Fragmentation Index,0.727
+Benchmark Fragmentation Index,0.898

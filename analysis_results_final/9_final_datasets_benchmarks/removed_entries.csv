@@ -1,0 +1,114 @@
+Original_Name,Count,Type,Reason
+Abstract),1,benchmarks,Orphaned closing paren
+Acc@0.5 IoU),1,benchmarks,Orphaned closing paren
+accuracy),1,benchmarks,Orphaned closing paren
+Aesthetic Score),1,benchmarks,Orphaned closing paren
+angular error),1,benchmarks,Orphaned closing paren
+annotation-free setting),1,benchmarks,Orphaned closing paren
+AP70),1,benchmarks,Orphaned closing paren
+Audio Quality scored by professional evaluators / MOS),1,benchmarks,Orphaned closing paren
+"BLEU-4, ROUGE, METEOR, CIDEr)",1,benchmarks,Orphaned closing paren
+C-V),1,benchmarks,Orphaned closing paren
+ChatGPT),1,benchmarks,Orphaned closing paren
+Coherence),1,benchmarks,Orphaned closing paren
+comparison,1,benchmarks,Invalid single word
+counting,1,benchmarks,Invalid single word
+Custom evaluation protocol: Accuracy (weight 0.4),1,benchmarks,Custom/author-specific dataset
+Custom perceived realism questionnaire,1,benchmarks,Custom/author-specific dataset
+Custom post-study questionnaire (5-point Likert),1,benchmarks,Custom/author-specific dataset
+Custom simulated robotic task benchmark (clear / abstract / creative prompts),1,benchmarks,Custom/author-specific dataset
+driver emotion recognition),1,benchmarks,Orphaned closing paren
+error rate),1,benchmarks,Orphaned closing paren
+"evaluated via LLM evaluator scores 1-5 and human/manual scoring, repeated samples per dataset)",1,benchmarks,Orphaned closing paren
+"evaluated with ROC-AUC, Accuracy, F1)",1,benchmarks,Orphaned closing paren
+"evaluated with Spearman correlation, F1, MAE)",1,benchmarks,Orphaned closing paren
+"evaluated with Spearman correlation, MAE)",1,benchmarks,Orphaned closing paren
+Faiss),1,benchmarks,Orphaned closing paren
+FID),1,benchmarks,Orphaned closing paren
+Goal,1,benchmarks,Invalid single word
+GPT-4 Eemotion estimation time),1,benchmarks,Orphaned closing paren
+GSM8k),1,benchmarks,Orphaned closing paren
+Interactivity),1,benchmarks,Orphaned closing paren
+Intra-cluster Distance),1,benchmarks,Orphaned closing paren
+LPIPS),1,benchmarks,Orphaned closing paren
+Memory Consumption),1,benchmarks,Orphaned closing paren
+MOS),1,benchmarks,Orphaned closing paren
+MP3D-EQA),1,benchmarks,Orphaned closing paren
+multi-center external survival validation),1,benchmarks,Orphaned closing paren
+N,1,benchmarks,Too short
+Navigation),1,benchmarks,Orphaned closing paren
+NOR),1,benchmarks,Orphaned closing paren
+Nr3D/Sr3D: grounding accuracy overall/easy/hard/view-dep/view-indep),1,benchmarks,Orphaned closing paren
+Overall Preference),1,benchmarks,Orphaned closing paren
+pragmatic and hedonic scales),1,benchmarks,Orphaned closing paren
+"pragmatic, hedonic, overall scores)",1,benchmarks,Orphaned closing paren
+precision-recall curves),1,benchmarks,Orphaned closing paren
+QueryAttr),1,benchmarks,Orphaned closing paren
+ROUGE),1,benchmarks,Orphaned closing paren
+ROUGE-L),1,benchmarks,Orphaned closing paren
+"S3DIS: B8/N4, B6/N6)",1,benchmarks,Orphaned closing paren
+Scene Graph Accuracy - SGA),1,benchmarks,Orphaned closing paren
+Scene update time),1,benchmarks,Orphaned closing paren
+solution path),1,benchmarks,Orphaned closing paren
+"splits/categories: Overall, Easy, Hard, View-Dependent, View-Independent)",1,benchmarks,Orphaned closing paren
+Sr3D),1,benchmarks,Orphaned closing paren
+success rate on test sets),1,benchmarks,Orphaned closing paren
+success rate),1,benchmarks,Orphaned closing paren
+system interactivity score),1,benchmarks,Orphaned closing paren
+Task 3: free behavior editing),1,benchmarks,Orphaned closing paren
+Total inference Time),1,benchmarks,Orphaned closing paren
+user engagement),1,benchmarks,Orphaned closing paren
+View-Dependent / View-Independent),1,benchmarks,Orphaned closing paren
+XR-QA-S subset),1,benchmarks,Orphaned closing paren
+XR-SceneCaption),1,benchmarks,Orphaned closing paren
+garden,4,datasets,Invalid single word
+sofa,4,datasets,Invalid single word
+wolf,4,datasets,Invalid single word
+"""Large Office"")",1,datasets,Orphaned closing paren
+"""WebColor"" style dataset derived from Klarna snapshots)",1,datasets,Orphaned closing paren
+10 sampled for user study),1,datasets,Orphaned closing paren
+19hz),1,datasets,Orphaned closing paren
+"260 training images for 13 classes, test set of 5 images per class)",1,datasets,Orphaned closing paren
+30-object dataset,1,datasets,Generic description
+"389,565 image-instruction pairs including short captions, long captions, image-to-JSON, and image-based QA)",1,datasets,Orphaned closing paren
+40-object dataset,1,datasets,Generic description
+50 generated scene-shot sequences evaluated against pre-designed storyboards,1,datasets,Generic description
+50-object dataset,1,datasets,Generic description
+500 user FAQs and answers),1,datasets,Orphaned closing paren
+54 examples across 3 environments),1,datasets,Orphaned closing paren
+60-object dataset,1,datasets,Generic description
+70-object dataset,1,datasets,Generic description
+80:20 train-test split),1,datasets,Orphaned closing paren
+Airplane,1,datasets,Invalid single word
+Benevolence,1,datasets,Invalid single word
+Car,1,datasets,Invalid single word
+ChartQA-H),1,datasets,Orphaned closing paren
+Collierville),1,datasets,Orphaned closing paren
+constructed dataset based on GenZI's Sketchfab),1,datasets,Orphaned closing paren
+Custom 3D vascular simulation (synthetic 3D vascular models — Models I–III,1,datasets,Custom/author-specific dataset
+Custom 75-dialogue dataset (proprietary sample set used for evaluation),1,datasets,Custom/author-specific dataset
+Custom author-collected image set (Google-searched images,1,datasets,Custom/author-specific dataset
+Custom ChatGPT-generated prompts (120),1,datasets,Custom/author-specific dataset
+Custom collected yoga video dataset (proprietary),1,datasets,Custom/author-specific dataset
+"Custom erroneous-sentence corpus (240 erroneous sentences per language — English based on James [12], German based on Politzer [22], recorded as audio)",1,datasets,Custom/author-specific dataset
+Custom GPT-3.5 Turbo-generated text dataset,1,datasets,Custom/author-specific dataset
+"Custom hallway image dataset (robot-captured left/front/right views, offline pre-recorded)",1,datasets,Custom/author-specific dataset
+"Custom photorealistic 3D scenes (50 scenes, 266 placement tasks)",1,datasets,Custom/author-specific dataset
+Custom Polycam-captured in-the-wild scenes (13 scenes),1,datasets,Custom/author-specific dataset
+Custom recorded sentences (3 participants × 10 example sentences in English and German),1,datasets,Custom/author-specific dataset
+Custom RGB-D data collected with Intel RealSense D455 (tennis-ball sequences used in Sawyer robot demo),1,datasets,Custom/author-specific dataset
+Custom RGB-D indoor dense video dataset (30 untrimmed videos collected with Microsoft Azure Kinect),1,datasets,Custom/author-specific dataset
+Custom rich-text edit dataset (few thousand triplets generated with GEMMA2B + RT2I),1,datasets,Custom/author-specific dataset
+Custom self-labeled instruction corpus (18 unique instructions,1,datasets,Custom/author-specific dataset
+Custom simulated dataset of 864 scene examples,1,datasets,Custom/author-specific dataset
+Custom VR question–answer dataset (collected from 5 Unity Asset Store scenes: Villa interior,1,datasets,Custom/author-specific dataset
+derived from ShapeNet),1,datasets,Orphaned closing paren
+filtered from COCO and Visual Genome),1,datasets,Orphaned closing paren
+gender and race subsets ~500 each),1,datasets,Orphaned closing paren
+Large Office),1,datasets,Orphaned closing paren
+McGill),1,datasets,Orphaned closing paren
+N,1,datasets,Too short
+RR-passage),1,datasets,Orphaned closing paren
+task set Tasks A–I),1,datasets,Orphaned closing paren
+"university campus floor, 11×12 m, 51 reference points, 17 cell towers)",1,datasets,Orphaned closing paren
+Viking village),1,datasets,Orphaned closing paren

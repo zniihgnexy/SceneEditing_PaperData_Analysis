@@ -1,0 +1,251 @@
+Category_Group,Category,Dataset,Count,Papers_in_Category,Percentage
+SR,SR-1: Raw Sensory / 2D,ScanNet,7,121,5.785123966942149
+SR,SR-1: Raw Sensory / 2D,Matterport3D,5,121,4.132231404958678
+SR,SR-1: Raw Sensory / 2D,ScanQA,4,121,3.3057851239669422
+SR,SR-1: Raw Sensory / 2D,REVERIE,4,121,3.3057851239669422
+SR,SR-1: Raw Sensory / 2D,COCO-Text,3,121,2.479338842975207
+SR,SR-1: Raw Sensory / 2D,ScanRefer,3,121,2.479338842975207
+SR,SR-1: Raw Sensory / 2D,Nr3D,3,121,2.479338842975207
+SR,SR-1: Raw Sensory / 2D,MS COCO,3,121,2.479338842975207
+SR,SR-1: Raw Sensory / 2D,ImageNet,3,121,2.479338842975207
+SR,SR-1: Raw Sensory / 2D,SVT,2,121,1.6528925619834711
+SR,SR-2: Geometric 3D explicit,ScanNet,29,150,19.333333333333332
+SR,SR-2: Geometric 3D explicit,ScanRefer,27,150,18.0
+SR,SR-2: Geometric 3D explicit,Nr3D,17,150,11.333333333333332
+SR,SR-2: Geometric 3D explicit,ScanQA,11,150,7.333333333333333
+SR,SR-2: Geometric 3D explicit,Sr3D,10,150,6.666666666666667
+SR,SR-2: Geometric 3D explicit,Matterport3D,7,150,4.666666666666667
+SR,SR-2: Geometric 3D explicit,S3DIS,6,150,4.0
+SR,SR-2: Geometric 3D explicit,nuScenes,5,150,3.3333333333333335
+SR,SR-2: Geometric 3D explicit,ScanNet200,5,150,3.3333333333333335
+SR,SR-2: Geometric 3D explicit,garden,4,150,2.666666666666667
+SR,SR-3: Implicit neural,Text2Shape,2,23,8.695652173913043
+SR,SR-3: Implicit neural,KITTI-360,2,23,8.695652173913043
+SR,SR-3: Implicit neural,Replica,2,23,8.695652173913043
+SR,SR-3: Implicit neural,ShapeNet,1,23,4.3478260869565215
+SR,SR-3: Implicit neural,Moat,1,23,4.3478260869565215
+SR,SR-3: Implicit neural,Waymo Open Dataset,1,23,4.3478260869565215
+SR,SR-3: Implicit neural,HoliCity,1,23,4.3478260869565215
+SR,SR-3: Implicit neural,HDRI collections (449 HDRIs collected from online HDRI databases),1,23,4.3478260869565215
+SR,SR-3: Implicit neural,Instant3D-10K,1,23,4.3478260869565215
+SR,SR-3: Implicit neural,Instant3D-20K,1,23,4.3478260869565215
+SR,SR-4: Explicit learned,garden,4,14,28.57142857142857
+SR,SR-4: Explicit learned,wolf,4,14,28.57142857142857
+SR,SR-4: Explicit learned,sofa,4,14,28.57142857142857
+SR,SR-4: Explicit learned,labdesk,2,14,14.285714285714285
+SR,SR-4: Explicit learned,WayveScenes101,1,14,7.142857142857142
+SR,SR-4: Explicit learned,Cityscapes (via SegFormer pre-trained model),1,14,7.142857142857142
+SR,SR-4: Explicit learned,Custom GPT-3.5 Turbo-generated text dataset,1,14,7.142857142857142
+SR,SR-4: Explicit learned,labdesk (collected),1,14,7.142857142857142
+SR,SR-4: Explicit learned,Egypt dataset,1,14,7.142857142857142
+SR,SR-4: Explicit learned,Tanks and Temples (museum dataset),1,14,7.142857142857142
+SR,SR-5: Semantic / structured,ScanNet,18,198,9.090909090909092
+SR,SR-5: Semantic / structured,ScanRefer,10,198,5.05050505050505
+SR,SR-5: Semantic / structured,Matterport3D,7,198,3.535353535353535
+SR,SR-5: Semantic / structured,ScanQA,7,198,3.535353535353535
+SR,SR-5: Semantic / structured,Nr3D,6,198,3.0303030303030303
+SR,SR-5: Semantic / structured,Visual Genome,5,198,2.525252525252525
+SR,SR-5: Semantic / structured,S3DIS,5,198,2.525252525252525
+SR,SR-5: Semantic / structured,HM3D,5,198,2.525252525252525
+SR,SR-5: Semantic / structured,REVERIE,5,198,2.525252525252525
+SR,SR-5: Semantic / structured,GQA,4,198,2.0202020202020203
+SR,SR-6: Unspecified / conceptual,ShareGPT4V,3,60,5.0
+SR,SR-6: Unspecified / conceptual,LibriSpeech,2,60,3.3333333333333335
+SR,SR-6: Unspecified / conceptual,HellaSwag,2,60,3.3333333333333335
+SR,SR-6: Unspecified / conceptual,C4,2,60,3.3333333333333335
+SR,SR-6: Unspecified / conceptual,Wikipedia,2,60,3.3333333333333335
+SR,SR-6: Unspecified / conceptual,SEEDBench,2,60,3.3333333333333335
+SR,SR-6: Unspecified / conceptual,GQA,2,60,3.3333333333333335
+SR,SR-6: Unspecified / conceptual,POPE,2,60,3.3333333333333335
+SR,SR-6: Unspecified / conceptual,MME,2,60,3.3333333333333335
+SR,SR-6: Unspecified / conceptual,TextVQA,2,60,3.3333333333333335
+TI,TI-1: 2D Interfaces,Matterport3D,2,27,7.4074074074074066
+TI,TI-1: 2D Interfaces,Text2Map (Text2Map-Test),1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,Room-to-Room (R2R),1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,MagicBrush image-editing dataset,1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,Adobe Stock (images collected via Adobe Stock API for 14 occupations,1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,gender and race subsets ~500 each),1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,Proprietary/self-collected photos,1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,copyright-free photos from online,1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,synthetically generated images (DALL·E 3 outputs),1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,AudioSet,1,27,3.7037037037037033
+TI,TI-2: 3D / Immersive Interfaces,garden,4,79,5.063291139240507
+TI,TI-2: 3D / Immersive Interfaces,wolf,4,79,5.063291139240507
+TI,TI-2: 3D / Immersive Interfaces,sofa,4,79,5.063291139240507
+TI,TI-2: 3D / Immersive Interfaces,NYU Depth Dataset,3,79,3.79746835443038
+TI,TI-2: 3D / Immersive Interfaces,Sun3D Dataset,2,79,2.5316455696202533
+TI,TI-2: 3D / Immersive Interfaces,PEARL (Placement Evaluation of Augmented Reality ELements),2,79,2.5316455696202533
+TI,TI-2: 3D / Immersive Interfaces,labdesk,2,79,2.5316455696202533
+TI,TI-2: 3D / Immersive Interfaces,BDL,2,79,2.5316455696202533
+TI,TI-2: 3D / Immersive Interfaces,kjgrct2yn3.3,2,79,2.5316455696202533
+TI,TI-2: 3D / Immersive Interfaces,Self-Collected Environmental Dataset (SCE),2,79,2.5316455696202533
+TI,TI-3: Not Specified,ScanNet,32,254,12.598425196850393
+TI,TI-3: Not Specified,ScanRefer,27,254,10.62992125984252
+TI,TI-3: Not Specified,Nr3D,17,254,6.692913385826772
+TI,TI-3: Not Specified,ScanQA,12,254,4.724409448818897
+TI,TI-3: Not Specified,Sr3D,10,254,3.937007874015748
+TI,TI-3: Not Specified,Matterport3D,8,254,3.149606299212598
+TI,TI-3: Not Specified,GQA,6,254,2.3622047244094486
+TI,TI-3: Not Specified,S3DIS,6,254,2.3622047244094486
+TI,TI-3: Not Specified,REVERIE,6,254,2.3622047244094486
+TI,TI-3: Not Specified,Visual Genome,5,254,1.968503937007874
+AD,"AD-1: Media Content (Images and videos, excluding XR)",GQA,6,110,5.454545454545454
+AD,"AD-1: Media Content (Images and videos, excluding XR)",Visual Genome,5,110,4.545454545454546
+AD,"AD-1: Media Content (Images and videos, excluding XR)",ScanRefer,5,110,4.545454545454546
+AD,"AD-1: Media Content (Images and videos, excluding XR)",ScanNet,5,110,4.545454545454546
+AD,"AD-1: Media Content (Images and videos, excluding XR)",COCO-Text,3,110,2.727272727272727
+AD,"AD-1: Media Content (Images and videos, excluding XR)",POPE,3,110,2.727272727272727
+AD,"AD-1: Media Content (Images and videos, excluding XR)",VQA,3,110,2.727272727272727
+AD,"AD-1: Media Content (Images and videos, excluding XR)",MS COCO,3,110,2.727272727272727
+AD,"AD-1: Media Content (Images and videos, excluding XR)",ImageNet,3,110,2.727272727272727
+AD,"AD-1: Media Content (Images and videos, excluding XR)",ShareGPT4V,3,110,2.727272727272727
+AD,AD-2: Robotics & Embodied Intelligence,ScanNet,21,121,17.355371900826448
+AD,AD-2: Robotics & Embodied Intelligence,ScanRefer,19,121,15.702479338842975
+AD,AD-2: Robotics & Embodied Intelligence,Nr3D,14,121,11.570247933884298
+AD,AD-2: Robotics & Embodied Intelligence,ScanQA,10,121,8.264462809917356
+AD,AD-2: Robotics & Embodied Intelligence,Matterport3D,8,121,6.6115702479338845
+AD,AD-2: Robotics & Embodied Intelligence,Sr3D,8,121,6.6115702479338845
+AD,AD-2: Robotics & Embodied Intelligence,REVERIE,6,121,4.958677685950414
+AD,AD-2: Robotics & Embodied Intelligence,HM3D,5,121,4.132231404958678
+AD,AD-2: Robotics & Embodied Intelligence,3DSSG,4,121,3.3057851239669422
+AD,AD-2: Robotics & Embodied Intelligence,3RScan,4,121,3.3057851239669422
+AD,AD-3: Autonomous Driving,ScanNet,5,30,16.666666666666664
+AD,AD-3: Autonomous Driving,nuScenes,4,30,13.333333333333334
+AD,AD-3: Autonomous Driving,S3DIS,3,30,10.0
+AD,AD-3: Autonomous Driving,Waymo Open Dataset,2,30,6.666666666666667
+AD,AD-3: Autonomous Driving,KITTI-360,2,30,6.666666666666667
+AD,AD-3: Autonomous Driving,ScanNet200,2,30,6.666666666666667
+AD,AD-3: Autonomous Driving,HoliCity,1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,HDRI collections (449 HDRIs collected from online HDRI databases),1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,MS-COCO,1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,COCO-Traffic,1,30,3.3333333333333335
+AD,AD-4: Other Industrial Settings,FreePDK45,1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,MVTec AD,1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,PV actual AD,1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,UCM-caption,1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,RSICD,1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,NWPU-caption,1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,Visual Genome (VG-150),1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,Panoptic Scene Graph Generation (PSG),1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,MSG (Manufacturing Scene Graph Generation),1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,CityFlow-NL,1,23,4.3478260869565215
+AD,AD-5: Healthcare,Visible Human Female (Visible Human Project),2,21,9.523809523809524
+AD,AD-5: Healthcare,BioCreative V Chemical Disease Relation (BC5CDR),1,21,4.761904761904762
+AD,AD-5: Healthcare,MIMIC-III,1,21,4.761904761904762
+AD,AD-5: Healthcare,BioLarkGSC+ (Bio-Lark GSC+),1,21,4.761904761904762
+AD,AD-5: Healthcare,RespondHealth / Harris Healthcare EHR dataset (~33.6M patients),1,21,4.761904761904762
+AD,AD-5: Healthcare,Chest ImaGenome (scene graphs for MIMIC-CXR),1,21,4.761904761904762
+AD,AD-5: Healthcare,Brown-COVID,1,21,4.761904761904762
+AD,AD-5: Healthcare,Penn-COVID,1,21,4.761904761904762
+AD,AD-5: Healthcare,R2R (Room-to-Room),1,21,4.761904761904762
+AD,AD-5: Healthcare,Matterport3D,1,21,4.761904761904762
+AD,AD-6: Virtual and Immersive Environments,ScanRefer,13,132,9.848484848484848
+AD,AD-6: Virtual and Immersive Environments,Nr3D,10,132,7.575757575757576
+AD,AD-6: Virtual and Immersive Environments,ScanNet,8,132,6.0606060606060606
+AD,AD-6: Virtual and Immersive Environments,Sr3D,6,132,4.545454545454546
+AD,AD-6: Virtual and Immersive Environments,garden,4,132,3.0303030303030303
+AD,AD-6: Virtual and Immersive Environments,wolf,4,132,3.0303030303030303
+AD,AD-6: Virtual and Immersive Environments,sofa,4,132,3.0303030303030303
+AD,AD-6: Virtual and Immersive Environments,ScanQA,4,132,3.0303030303030303
+AD,AD-6: Virtual and Immersive Environments,NYU Depth Dataset,3,132,2.272727272727273
+AD,AD-6: Virtual and Immersive Environments,Sun3D Dataset,2,132,1.5151515151515151
+AD,AD-7: Education & Language Learning,Visible Human Female (Visible Human Project),2,34,5.88235294117647
+AD,AD-7: Education & Language Learning,Egypt dataset,1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,Tanks and Temples (museum dataset),1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,Electric Devices (custom TQA dataset),1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,Visual Genome,1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,RSVQA-LR (Remote Sensing VQA - Low Resolution),1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,ChartsQA,1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,NIST TRECVID 2023 DVU dataset,1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,NLPCC DBQA,1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,TrecQA,1,34,2.941176470588235
+AD,"AD-8: Security, Ethics & Trust Systems",Real-world AR application image streams,2,15,13.333333333333334
+AD,"AD-8: Security, Ethics & Trust Systems",Adobe Stock (images collected via Adobe Stock API for 14 occupations,1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",gender and race subsets ~500 each),1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",GQA,1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",OK-VQA,1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",Augmented OK-VQA,1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",MovieGraphs,1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",Custom RGB-D indoor dense video dataset (30 untrimmed videos collected with Microsoft Azure Kinect),1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",ActivityNet (pre-training),1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",COCO Panoptic (used to train Mask2Former),1,15,6.666666666666667
+AD,AD-9: Other Software and Data Tools,ScanNet,6,78,7.6923076923076925
+AD,AD-9: Other Software and Data Tools,ScanRefer,4,78,5.128205128205128
+AD,AD-9: Other Software and Data Tools,ScanQA,3,78,3.8461538461538463
+AD,AD-9: Other Software and Data Tools,Visual Genome,2,78,2.564102564102564
+AD,AD-9: Other Software and Data Tools,Structured3D,2,78,2.564102564102564
+AD,AD-9: Other Software and Data Tools,Matterport3D,2,78,2.564102564102564
+AD,AD-9: Other Software and Data Tools,SQA3D,2,78,2.564102564102564
+AD,AD-9: Other Software and Data Tools,nuScenes,2,78,2.564102564102564
+AD,AD-9: Other Software and Data Tools,Nr3D,2,78,2.564102564102564
+AD,AD-9: Other Software and Data Tools,Sr3D,2,78,2.564102564102564
+SE,SE-1: Geometry Edits,garden,4,25,16.0
+SE,SE-1: Geometry Edits,wolf,4,25,16.0
+SE,SE-1: Geometry Edits,sofa,4,25,16.0
+SE,SE-1: Geometry Edits,ShapeNet,2,25,8.0
+SE,SE-1: Geometry Edits,Text2Shape,2,25,8.0
+SE,SE-1: Geometry Edits,labdesk,2,25,8.0
+SE,SE-1: Geometry Edits,Visible Human Female (Visible Human Project),2,25,8.0
+SE,SE-1: Geometry Edits,Moat,1,25,4.0
+SE,SE-1: Geometry Edits,labdesk (collected),1,25,4.0
+SE,SE-1: Geometry Edits,WordNet,1,25,4.0
+SE,SE-2: Layout Edits,NYU Depth Dataset,3,33,9.090909090909092
+SE,SE-2: Layout Edits,Sun3D Dataset,2,33,6.0606060606060606
+SE,SE-2: Layout Edits,PEARL (Placement Evaluation of Augmented Reality ELements),2,33,6.0606060606060606
+SE,SE-2: Layout Edits,3D-FRONT,2,33,6.0606060606060606
+SE,SE-2: Layout Edits,BDL,2,33,6.0606060606060606
+SE,SE-2: Layout Edits,kjgrct2yn3.3,2,33,6.0606060606060606
+SE,SE-2: Layout Edits,Self-Collected Environmental Dataset (SCE),2,33,6.0606060606060606
+SE,SE-2: Layout Edits,LAION-2B,2,33,6.0606060606060606
+SE,SE-2: Layout Edits,MagicBrush image-editing dataset,1,33,3.0303030303030303
+SE,SE-2: Layout Edits,Waymo Open Dataset,1,33,3.0303030303030303
+SE,SE-3: Appearance (Photometric / Material) Edits,garden,3,25,12.0
+SE,SE-3: Appearance (Photometric / Material) Edits,wolf,3,25,12.0
+SE,SE-3: Appearance (Photometric / Material) Edits,sofa,3,25,12.0
+SE,SE-3: Appearance (Photometric / Material) Edits,MagicBrush image-editing dataset,1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,SynText,1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,COCO-Text,1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,ICDAR2013,1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,ICDAR2015,1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,IIIT5K,1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,SVT,1,25,4.0
+SE,SE-4: Semantic (Meaning / Label) Edits,MagicBrush image-editing dataset,1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,Adobe Stock (images collected via Adobe Stock API for 14 occupations,1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,gender and race subsets ~500 each),1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,Custom rich-text edit dataset (few thousand triplets generated with GEMMA2B + RT2I),1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,300 hand-written rich-text captions (curated),1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,Sample triplets / 100 held-out captions & 200 hand-written sample triplets from InstructPix2Pix ([2]),1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,ISPRS Vaihingen dataset,1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,"Demo dataset (proprietary office scene scans: ""Day 1""",1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,"""Day 2""",1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,"""Large Office"")",1,12,8.333333333333332
+SE,SE-5: Behavior / Temporal Edits,garden,4,41,9.75609756097561
+SE,SE-5: Behavior / Temporal Edits,wolf,4,41,9.75609756097561
+SE,SE-5: Behavior / Temporal Edits,sofa,4,41,9.75609756097561
+SE,SE-5: Behavior / Temporal Edits,labdesk,2,41,4.878048780487805
+SE,SE-5: Behavior / Temporal Edits,Waymo Open Dataset,1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,HoliCity,1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,HDRI collections (449 HDRIs collected from online HDRI databases),1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,labdesk (collected),1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,MARCER reference dataset (54 manually annotated examples),1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,Participant study data (15 participants),1,41,2.4390243902439024
+SE,SE-6: Scene Perception and Analysis (no editing),ScanNet,32,297,10.774410774410773
+SE,SE-6: Scene Perception and Analysis (no editing),ScanRefer,27,297,9.090909090909092
+SE,SE-6: Scene Perception and Analysis (no editing),Nr3D,17,297,5.723905723905724
+SE,SE-6: Scene Perception and Analysis (no editing),ScanQA,12,297,4.040404040404041
+SE,SE-6: Scene Perception and Analysis (no editing),Matterport3D,10,297,3.3670033670033668
+SE,SE-6: Scene Perception and Analysis (no editing),Sr3D,10,297,3.3670033670033668
+SE,SE-6: Scene Perception and Analysis (no editing),Visual Genome,6,297,2.0202020202020203
+SE,SE-6: Scene Perception and Analysis (no editing),GQA,6,297,2.0202020202020203
+SE,SE-6: Scene Perception and Analysis (no editing),S3DIS,6,297,2.0202020202020203
+SE,SE-6: Scene Perception and Analysis (no editing),REVERIE,6,297,2.0202020202020203
+SE,SE-7: Other Interactions,AudioSet,2,24,8.333333333333332
+SE,SE-7: Other Interactions,Visible Human Female (Visible Human Project),2,24,8.333333333333332
+SE,SE-7: Other Interactions,YouTube 360° videos (24 selected),1,24,4.166666666666666
+SE,SE-7: Other Interactions,LLM-labeled synthetic interaction dataset (generated and labeled with OpenAI text-davinci-002),1,24,4.166666666666666
+SE,SE-7: Other Interactions,Personalized interaction dataset (collected from 12 participants using Meta Quest 2),1,24,4.166666666666666
+SE,SE-7: Other Interactions,Multisensory-Universe,1,24,4.166666666666666
+SE,SE-7: Other Interactions,Habitat-Matterport 3D (HM3D),1,24,4.166666666666666
+SE,SE-7: Other Interactions,ObjectFolder,1,24,4.166666666666666
+SE,SE-7: Other Interactions,Objaverse,1,24,4.166666666666666
+SE,SE-7: Other Interactions,Visible Korean Human,1,24,4.166666666666666

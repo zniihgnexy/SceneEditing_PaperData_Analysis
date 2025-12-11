@@ -1,0 +1,251 @@
+Category_Group,Category,Metric,Count,Papers_in_Category,Percentage
+SR,SR-1: Raw Sensory / 2D,CIDEr,6,121,4.958677685950414
+SR,SR-1: Raw Sensory / 2D,LPIPS,4,121,3.3057851239669422
+SR,SR-1: Raw Sensory / 2D,METEOR,4,121,3.3057851239669422
+SR,SR-1: Raw Sensory / 2D,SSIM,3,121,2.479338842975207
+SR,SR-1: Raw Sensory / 2D,Evaluation metrics: Success Rate (SR),3,121,2.479338842975207
+SR,SR-1: Raw Sensory / 2D,Accuracy,2,121,1.6528925619834711
+SR,SR-1: Raw Sensory / 2D,SPL,2,121,1.6528925619834711
+SR,SR-1: Raw Sensory / 2D,Oracle Success Rate (OSR),2,121,1.6528925619834711
+SR,SR-1: Raw Sensory / 2D,Trajectory Length (TL),2,121,1.6528925619834711
+SR,SR-1: Raw Sensory / 2D,Remote Sensing Image Change Captioning (RSICC),2,121,1.6528925619834711
+SR,SR-2: Geometric 3D explicit,METEOR,7,150,4.666666666666667
+SR,SR-2: Geometric 3D explicit,3D Visual Grounding,4,150,2.666666666666667
+SR,SR-2: Geometric 3D explicit,CIDEr,4,150,2.666666666666667
+SR,SR-2: Geometric 3D explicit,ROUGE,3,150,2.0
+SR,SR-2: Geometric 3D explicit,ROUGE-L,3,150,2.0
+SR,SR-2: Geometric 3D explicit,3D visual grounding,3,150,2.0
+SR,SR-2: Geometric 3D explicit,Fidelity,2,150,1.3333333333333335
+SR,SR-2: Geometric 3D explicit,Accuracy,2,150,1.3333333333333335
+SR,SR-2: Geometric 3D explicit,Success Rate (SR),2,150,1.3333333333333335
+SR,SR-2: Geometric 3D explicit,Success weighted by Path Length (SPL),2,150,1.3333333333333335
+SR,SR-3: Implicit neural,SSIM,3,23,13.043478260869565
+SR,SR-3: Implicit neural,L1 loss,2,23,8.695652173913043
+SR,SR-3: Implicit neural,LPIPS,2,23,8.695652173913043
+SR,SR-3: Implicit neural,LPIPS (perceptual similarity),1,23,4.3478260869565215
+SR,SR-3: Implicit neural,Text-to-shape,1,23,4.3478260869565215
+SR,SR-3: Implicit neural,Image-to-shape,1,23,4.3478260869565215
+SR,SR-3: Implicit neural,Multimodal-to-shape,1,23,4.3478260869565215
+SR,SR-3: Implicit neural,Shape-to-text (shape captioning),1,23,4.3478260869565215
+SR,SR-3: Implicit neural,Shape editing,1,23,4.3478260869565215
+SR,SR-3: Implicit neural,Shape completion,1,23,4.3478260869565215
+SR,SR-4: Explicit learned,Open-vocabulary 3D scene segmentation,1,14,7.142857142857142
+SR,SR-4: Explicit learned,Intersection over Union (IoU),1,14,7.142857142857142
+SR,SR-4: Explicit learned,Accuracy,1,14,7.142857142857142
+SR,SR-4: Explicit learned,Precision,1,14,7.142857142857142
+SR,SR-4: Explicit learned,mean Average Precision (mAP),1,14,7.142857142857142
+SR,SR-4: Explicit learned,Peak Signal-to-Noise Ratio (PSNR),1,14,7.142857142857142
+SR,SR-4: Explicit learned,Material analysis (physical property prediction),1,14,7.142857142857142
+SR,SR-4: Explicit learned,Comparison to standard robotic ultrasound procedure (participant user study),1,14,7.142857142857142
+SR,SR-4: Explicit learned,3D scene reconstruction / novel view synthesis,1,14,7.142857142857142
+SR,SR-4: Explicit learned,L1 loss,1,14,7.142857142857142
+SR,SR-5: Semantic / structured,Accuracy,8,198,4.040404040404041
+SR,SR-5: Semantic / structured,Recall,6,198,3.0303030303030303
+SR,SR-5: Semantic / structured,Success weighted by Path Length (SPL),6,198,3.0303030303030303
+SR,SR-5: Semantic / structured,Evaluation metrics: Success Rate (SR),6,198,3.0303030303030303
+SR,SR-5: Semantic / structured,Precision,5,198,2.525252525252525
+SR,SR-5: Semantic / structured,METEOR,5,198,2.525252525252525
+SR,SR-5: Semantic / structured,CIDEr,4,198,2.0202020202020203
+SR,SR-5: Semantic / structured,Navigation Error (NE),4,198,2.0202020202020203
+SR,SR-5: Semantic / structured,Trajectory Length (TL),4,198,2.0202020202020203
+SR,SR-5: Semantic / structured,Intersection over Union (IoU),3,198,1.5151515151515151
+SR,SR-6: Unspecified / conceptual,Recall,4,60,6.666666666666667
+SR,SR-6: Unspecified / conceptual,CIDEr,3,60,5.0
+SR,SR-6: Unspecified / conceptual,Accuracy,3,60,5.0
+SR,SR-6: Unspecified / conceptual,Precision,3,60,5.0
+SR,SR-6: Unspecified / conceptual,Image classification (MNIST),1,60,1.6666666666666667
+SR,SR-6: Unspecified / conceptual,Metrics: Accuracy,1,60,1.6666666666666667
+SR,SR-6: Unspecified / conceptual,Dense Video Captioning (YouCook2) — SODA_c,1,60,1.6666666666666667
+SR,SR-6: Unspecified / conceptual,F1 (avg over IoU thresholds 0.3/0.5/0.7/0.9),1,60,1.6666666666666667
+SR,SR-6: Unspecified / conceptual,"Temporal Grounding (Charades-STA) — R@1 at IoU thresholds (e.g., IoU=0.5, IoU=0.7)",1,60,1.6666666666666667
+SR,SR-6: Unspecified / conceptual,"Highlight Detection (QVHighlights) — mAP@IoU (0.5, 0.75)",1,60,1.6666666666666667
+TI,TI-1: 2D Interfaces,Accuracy,2,27,7.4074074074074066
+TI,TI-1: 2D Interfaces,L1 loss,1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,LPIPS (perceptual similarity),1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,BP2-Graph Edit Distance (BP2-GED),1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,Graph Edit Distance (GED),1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,"CLIP-I, CLIP-T, Alignment, and Coherence",1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,CLIP zero-shot image ranking (CLIP score = cosine similarity) evaluated via ROC / precision-recall,1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,"Misrank rate broken down by protected attributes (gender, race)",1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,Identity-preservation metrics: LPIPS,1,27,3.7037037037037033
+TI,TI-1: 2D Interfaces,ArcFace cosine similarity,1,27,3.7037037037037033
+TI,TI-2: 3D / Immersive Interfaces,Fidelity,2,79,2.5316455696202533
+TI,TI-2: 3D / Immersive Interfaces,Spatio-visual range (viewpoint) queries,2,79,2.5316455696202533
+TI,TI-2: 3D / Immersive Interfaces,"Obstruction detection (accuracy, detection latency)",2,79,2.5316455696202533
+TI,TI-2: 3D / Immersive Interfaces,"Information manipulation detection (accuracy, detection latency)",2,79,2.5316455696202533
+TI,TI-2: 3D / Immersive Interfaces,Material analysis (physical property prediction),1,79,1.2658227848101267
+TI,TI-2: 3D / Immersive Interfaces,Scene Description Benchmark / Sensor Interpretation & Visualization Benchmark (evaluated with five metrics: Specificity,1,79,1.2658227848101267
+TI,TI-2: 3D / Immersive Interfaces,Coherence),1,79,1.2658227848101267
+TI,TI-2: 3D / Immersive Interfaces,Scene Production Quality (quality/fidelity of generated 3D AR scenes,1,79,1.2658227848101267
+TI,TI-2: 3D / Immersive Interfaces,Comparison to standard robotic ultrasound procedure (participant user study),1,79,1.2658227848101267
+TI,TI-2: 3D / Immersive Interfaces,3D scene reconstruction / novel view synthesis,1,79,1.2658227848101267
+TI,TI-3: Not Specified,METEOR,11,254,4.330708661417323
+TI,TI-3: Not Specified,CIDEr,10,254,3.937007874015748
+TI,TI-3: Not Specified,Accuracy,8,254,3.149606299212598
+TI,TI-3: Not Specified,Recall,8,254,3.149606299212598
+TI,TI-3: Not Specified,Precision,7,254,2.7559055118110236
+TI,TI-3: Not Specified,Success weighted by Path Length (SPL),6,254,2.3622047244094486
+TI,TI-3: Not Specified,LPIPS,5,254,1.968503937007874
+TI,TI-3: Not Specified,Evaluation metrics: Success Rate (SR),5,254,1.968503937007874
+TI,TI-3: Not Specified,ROUGE,5,254,1.968503937007874
+TI,TI-3: Not Specified,Trajectory Length (TL),5,254,1.968503937007874
+AD,"AD-1: Media Content (Images and videos, excluding XR)",CIDEr,7,110,6.363636363636363
+AD,"AD-1: Media Content (Images and videos, excluding XR)",METEOR,5,110,4.545454545454546
+AD,"AD-1: Media Content (Images and videos, excluding XR)",LPIPS,4,110,3.6363636363636362
+AD,"AD-1: Media Content (Images and videos, excluding XR)",SSIM,3,110,2.727272727272727
+AD,"AD-1: Media Content (Images and videos, excluding XR)",Fréchet Inception Distance (FID),3,110,2.727272727272727
+AD,"AD-1: Media Content (Images and videos, excluding XR)",Accuracy,3,110,2.727272727272727
+AD,"AD-1: Media Content (Images and videos, excluding XR)",LPIPS (perceptual similarity),2,110,1.8181818181818181
+AD,"AD-1: Media Content (Images and videos, excluding XR)",Frechet Inception Distance (FID),2,110,1.8181818181818181
+AD,"AD-1: Media Content (Images and videos, excluding XR)",Inception Score (IS),2,110,1.8181818181818181
+AD,"AD-1: Media Content (Images and videos, excluding XR)",3D dense captioning,2,110,1.8181818181818181
+AD,AD-2: Robotics & Embodied Intelligence,Success weighted by Path Length (SPL),6,121,4.958677685950414
+AD,AD-2: Robotics & Embodied Intelligence,Evaluation metrics: Success Rate (SR),5,121,4.132231404958678
+AD,AD-2: Robotics & Embodied Intelligence,Trajectory Length (TL),5,121,4.132231404958678
+AD,AD-2: Robotics & Embodied Intelligence,Navigation Error (NE),4,121,3.3057851239669422
+AD,AD-2: Robotics & Embodied Intelligence,METEOR,4,121,3.3057851239669422
+AD,AD-2: Robotics & Embodied Intelligence,Success Rate (SR),3,121,2.479338842975207
+AD,AD-2: Robotics & Embodied Intelligence,3D Visual Grounding,3,121,2.479338842975207
+AD,AD-2: Robotics & Embodied Intelligence,SPL,3,121,2.479338842975207
+AD,AD-2: Robotics & Embodied Intelligence,Oracle Success Rate (OSR),3,121,2.479338842975207
+AD,AD-2: Robotics & Embodied Intelligence,Recall,2,121,1.6528925619834711
+AD,AD-3: Autonomous Driving,Intersection over Union (IoU),2,30,6.666666666666667
+AD,AD-3: Autonomous Driving,Accuracy,2,30,6.666666666666667
+AD,AD-3: Autonomous Driving,3D object detection on Waymo (evaluated with AP30,1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,AP70),1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,Photo‑realism evaluation for wide‑angle rendering (reported % improvement),1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,Task completion accuracy for language‑command editing (categories: Deletion,1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,Revision,1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,Text-to-Image / Layout-to-Image generation,1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,Inception Score (IS),1,30,3.3333333333333335
+AD,AD-3: Autonomous Driving,Fréchet Inception Distance (FID),1,30,3.3333333333333335
+AD,AD-4: Other Industrial Settings,Spatio-visual range (viewpoint) queries,2,23,8.695652173913043
+AD,AD-4: Other Industrial Settings,Remote Sensing Image Captioning (RSIC),1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,Scene Graph Generation (SGG),1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,Panoptic Scene Graph Generation (PSG task),1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,"Recall@K (R@20, R@50, R@100)",1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,"meanRecall@K (mR@20, mR@50, mR@100)",1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,Knowledge Question Answering (domain-specific QA) / Fault diagnosis Q&A (demonstration),1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,Model comparison across LLMs (Baichuan2-13B-Chat,1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,Real-world battery bolt disassembly on EOL-EVBs (20 bolt types from 3 different battery pack types),1,23,4.3478260869565215
+AD,AD-4: Other Industrial Settings,"Experimental task suite: (1) Sleeve replacement during disassembly, (2) Obstacle clearance affecting disassembly, (3) Continuous large-scale screw disassembly, (4) Disassembly in designated areas",1,23,4.3478260869565215
+AD,AD-5: Healthcare,Comparison to standard robotic ultrasound procedure (participant user study),1,21,4.761904761904762
+AD,AD-5: Healthcare,HPO extraction and mapping on BioLarkGSC+,1,21,4.761904761904762
+AD,AD-5: Healthcare,Patient search / rare-disease identification (Dravet syndrome) on RespondHealth EHR dataset,1,21,4.761904761904762
+AD,AD-5: Healthcare,Evaluation metrics: Precision,1,21,4.761904761904762
+AD,AD-5: Healthcare,Recall,1,21,4.761904761904762
+AD,AD-5: Healthcare,F1,1,21,4.761904761904762
+AD,AD-5: Healthcare,Micro Accuracy,1,21,4.761904761904762
+AD,AD-5: Healthcare,"Radiology report generation (evaluated with BLEU, METEOR, ROUGE-L, CIDEr-D)",1,21,4.761904761904762
+AD,AD-5: Healthcare,Survival prediction / survival analysis (Cox Proportional Hazards / CoxPH loss,1,21,4.761904761904762
+AD,AD-5: Healthcare,Vision-and-Language Navigation (VLN) / R2R benchmark (evaluated with metrics such as Success Rate (SR) and Navigation Error),1,21,4.761904761904762
+AD,AD-6: Virtual and Immersive Environments,METEOR,3,132,2.272727272727273
+AD,AD-6: Virtual and Immersive Environments,Fidelity,2,132,1.5151515151515151
+AD,AD-6: Virtual and Immersive Environments,3D Visual Grounding,2,132,1.5151515151515151
+AD,AD-6: Virtual and Immersive Environments,ROUGE,2,132,1.5151515151515151
+AD,AD-6: Virtual and Immersive Environments,Recall,2,132,1.5151515151515151
+AD,AD-6: Virtual and Immersive Environments,Spatio-visual range (viewpoint) queries,2,132,1.5151515151515151
+AD,AD-6: Virtual and Immersive Environments,"Obstruction detection (accuracy, detection latency)",2,132,1.5151515151515151
+AD,AD-6: Virtual and Immersive Environments,"Information manipulation detection (accuracy, detection latency)",2,132,1.5151515151515151
+AD,AD-6: Virtual and Immersive Environments,Accuracy,2,132,1.5151515151515151
+AD,AD-6: Virtual and Immersive Environments,Text-to-shape,1,132,0.7575757575757576
+AD,AD-7: Education & Language Learning,Accuracy,2,34,5.88235294117647
+AD,AD-7: Education & Language Learning,Precision,2,34,5.88235294117647
+AD,AD-7: Education & Language Learning,Recall,2,34,5.88235294117647
+AD,AD-7: Education & Language Learning,3D scene reconstruction / novel view synthesis,1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,L1 loss,1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,D-SSIM,1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,Training time comparison (Nerfacto vs SplatFacto),1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,Visual Question Answering (VQA) task,1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,NIST TRECVID 2023 Deep Video Understanding (DVU) task (scene-level and movie-level queries),1,34,2.941176470588235
+AD,AD-7: Education & Language Learning,Accuracy (ACC),1,34,2.941176470588235
+AD,"AD-8: Security, Ethics & Trust Systems","Obstruction detection (accuracy, detection latency)",2,15,13.333333333333334
+AD,"AD-8: Security, Ethics & Trust Systems","Information manipulation detection (accuracy, detection latency)",2,15,13.333333333333334
+AD,"AD-8: Security, Ethics & Trust Systems",Evaluation metrics: Accuracy,2,15,13.333333333333334
+AD,"AD-8: Security, Ethics & Trust Systems",CLIP zero-shot image ranking (CLIP score = cosine similarity) evaluated via ROC / precision-recall,1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems","Misrank rate broken down by protected attributes (gender, race)",1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",Identity-preservation metrics: LPIPS,1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",ArcFace cosine similarity,1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",GradCAM visualization (qualitative),1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",Visual Question Answering (VQA) — GQA benchmark (Train/Validation/Test-dev),1,15,6.666666666666667
+AD,"AD-8: Security, Ethics & Trust Systems",Evaluation metric: Accuracy,1,15,6.666666666666667
+AD,AD-9: Other Software and Data Tools,Recall,6,78,7.6923076923076925
+AD,AD-9: Other Software and Data Tools,Accuracy,5,78,6.41025641025641
+AD,AD-9: Other Software and Data Tools,Precision,4,78,5.128205128205128
+AD,AD-9: Other Software and Data Tools,F1,3,78,3.8461538461538463
+AD,AD-9: Other Software and Data Tools,Evaluation metrics: Precision,2,78,2.564102564102564
+AD,AD-9: Other Software and Data Tools,Evaluation metrics: Accuracy,2,78,2.564102564102564
+AD,AD-9: Other Software and Data Tools,F1 score,2,78,2.564102564102564
+AD,AD-9: Other Software and Data Tools,CIDEr,2,78,2.564102564102564
+AD,AD-9: Other Software and Data Tools,Remote Sensing Image Change Captioning (RSICC),2,78,2.564102564102564
+AD,AD-9: Other Software and Data Tools,Image classification (MNIST),1,78,1.282051282051282
+SE,SE-1: Geometry Edits,L1 loss,1,25,4.0
+SE,SE-1: Geometry Edits,LPIPS (perceptual similarity),1,25,4.0
+SE,SE-1: Geometry Edits,Text-to-shape,1,25,4.0
+SE,SE-1: Geometry Edits,Image-to-shape,1,25,4.0
+SE,SE-1: Geometry Edits,Multimodal-to-shape,1,25,4.0
+SE,SE-1: Geometry Edits,Shape-to-text (shape captioning),1,25,4.0
+SE,SE-1: Geometry Edits,Shape editing,1,25,4.0
+SE,SE-1: Geometry Edits,Shape completion,1,25,4.0
+SE,SE-1: Geometry Edits,Shape reasoning,1,25,4.0
+SE,SE-1: Geometry Edits,Evaluation metrics: 3D IoU,1,25,4.0
+SE,SE-2: Layout Edits,Fidelity,2,33,6.0606060606060606
+SE,SE-2: Layout Edits,L1 loss,1,33,3.0303030303030303
+SE,SE-2: Layout Edits,LPIPS (perceptual similarity),1,33,3.0303030303030303
+SE,SE-2: Layout Edits,"CLIP-I, CLIP-T, Alignment, and Coherence",1,33,3.0303030303030303
+SE,SE-2: Layout Edits,3D object detection on Waymo (evaluated with AP30,1,33,3.0303030303030303
+SE,SE-2: Layout Edits,AP70),1,33,3.0303030303030303
+SE,SE-2: Layout Edits,Photo‑realism evaluation for wide‑angle rendering (reported % improvement),1,33,3.0303030303030303
+SE,SE-2: Layout Edits,Task completion accuracy for language‑command editing (categories: Deletion,1,33,3.0303030303030303
+SE,SE-2: Layout Edits,Revision,1,33,3.0303030303030303
+SE,SE-2: Layout Edits,Text-conditioned 3D indoor scene generation,1,33,3.0303030303030303
+SE,SE-3: Appearance (Photometric / Material) Edits,LPIPS,2,25,8.0
+SE,SE-3: Appearance (Photometric / Material) Edits,L1 loss,1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,LPIPS (perceptual similarity),1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,"CLIP-I, CLIP-T, Alignment, and Coherence",1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,PSNR,1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,SSIM,1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,OCR accuracy (character-level),1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,OCR accuracy (word-level),1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,Scene text manipulation / editing,1,25,4.0
+SE,SE-3: Appearance (Photometric / Material) Edits,CLIP zero-shot image ranking (CLIP score = cosine similarity) evaluated via ROC / precision-recall,1,25,4.0
+SE,SE-4: Semantic (Meaning / Label) Edits,"CLIP-I, CLIP-T, Alignment, and Coherence",1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,CLIP zero-shot image ranking (CLIP score = cosine similarity) evaluated via ROC / precision-recall,1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,"Misrank rate broken down by protected attributes (gender, race)",1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,Identity-preservation metrics: LPIPS,1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,ArcFace cosine similarity,1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,GradCAM visualization (qualitative),1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,Image–caption CLIP similarity (CLIP score) for filtering/evaluation,1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,Qualitative comparison vs InstructPix2Pix (text-driven image editing),1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,Human inspection of LLM-generated suggestions,1,12,8.333333333333332
+SE,SE-4: Semantic (Meaning / Label) Edits,Intelligent object inventory / object change detection (missing/unchanged objects) (AR demo),1,12,8.333333333333332
+SE,SE-5: Behavior / Temporal Edits,3D object detection on Waymo (evaluated with AP30,1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,AP70),1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,Photo‑realism evaluation for wide‑angle rendering (reported % improvement),1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,Task completion accuracy for language‑command editing (categories: Deletion,1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,Revision,1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,Material analysis (physical property prediction),1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,Comparison to standard robotic ultrasound procedure (participant user study),1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,Preliminary user study (usability/robustness evaluation),1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,Consumed API tokens (token usage reduction),1,41,2.4390243902439024
+SE,SE-5: Behavior / Temporal Edits,Paired t-test for statistical significance,1,41,2.4390243902439024
+SE,SE-6: Scene Perception and Analysis (no editing),METEOR,11,297,3.7037037037037033
+SE,SE-6: Scene Perception and Analysis (no editing),Accuracy,10,297,3.3670033670033668
+SE,SE-6: Scene Perception and Analysis (no editing),CIDEr,10,297,3.3670033670033668
+SE,SE-6: Scene Perception and Analysis (no editing),Recall,10,297,3.3670033670033668
+SE,SE-6: Scene Perception and Analysis (no editing),Precision,8,297,2.6936026936026933
+SE,SE-6: Scene Perception and Analysis (no editing),Success weighted by Path Length (SPL),6,297,2.0202020202020203
+SE,SE-6: Scene Perception and Analysis (no editing),Evaluation metrics: Success Rate (SR),6,297,2.0202020202020203
+SE,SE-6: Scene Perception and Analysis (no editing),ROUGE,5,297,1.6835016835016834
+SE,SE-6: Scene Perception and Analysis (no editing),Trajectory Length (TL),5,297,1.6835016835016834
+SE,SE-6: Scene Perception and Analysis (no editing),3D Visual Grounding,4,297,1.3468013468013467
+SE,SE-7: Other Interactions,Spatio-visual range (viewpoint) queries,2,24,8.333333333333332
+SE,SE-7: Other Interactions,Audio-Visual Question Answering (AVQA),1,24,4.166666666666666
+SE,SE-7: Other Interactions,Audio-Visual Sound Event Detection / Audio-Visual Consistency Detection,1,24,4.166666666666666
+SE,SE-7: Other Interactions,Sound Description Generation (audio captioning),1,24,4.166666666666666
+SE,SE-7: Other Interactions,Paired t-test for statistical significance,1,24,4.166666666666666
+SE,SE-7: Other Interactions,Multisensory captioning,1,24,4.166666666666666
+SE,SE-7: Other Interactions,educational effectiveness,1,24,4.166666666666666
+SE,SE-7: Other Interactions,User satisfaction rate,1,24,4.166666666666666
+SE,SE-7: Other Interactions,Question-answering (tourism/monument QA),1,24,4.166666666666666
+SE,SE-7: Other Interactions,Multimodal interaction / 3D scene interaction (quality/relevance of multimodal responses),1,24,4.166666666666666

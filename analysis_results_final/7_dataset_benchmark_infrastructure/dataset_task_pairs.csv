@@ -1,0 +1,31 @@
+Dataset,Task,Count
+ScanRefer,Acc@0.5,3
+Nr3D,Acc@0.5,3
+NYU Depth Dataset,PEARL benchmark (Placement Evaluation of Augmented Reality ELements),2
+NYU Depth Dataset,Exact Match (EM) metric,2
+NYU Depth Dataset,Sentence-BERT (sBERT) similarity metric,2
+Sun3D Dataset,PEARL benchmark (Placement Evaluation of Augmented Reality ELements),2
+Sun3D Dataset,Exact Match (EM) metric,2
+Sun3D Dataset,Sentence-BERT (sBERT) similarity metric,2
+PEARL (Placement Evaluation of Augmented Reality ELements),PEARL benchmark (Placement Evaluation of Augmented Reality ELements),2
+PEARL (Placement Evaluation of Augmented Reality ELements),Exact Match (EM) metric,2
+PEARL (Placement Evaluation of Augmented Reality ELements),Sentence-BERT (sBERT) similarity metric,2
+BDL,Integration,2
+BDL,Utilization,2
+kjgrct2yn3.3,Integration,2
+kjgrct2yn3.3,Utilization,2
+Self-Collected Environmental Dataset (SCE),Integration,2
+Self-Collected Environmental Dataset (SCE),Utilization,2
+GQA,GQA,2
+GQA,POPE,2
+MMBench,GQA,2
+MMBench,POPE,2
+POPE,GQA,2
+POPE,POPE,2
+ScanNet,3D semantic segmentation,2
+ScanNet,3D instance segmentation,2
+ScanNet,XR-EmbodiedPlanning,2
+HM3D,XR-EmbodiedPlanning,2
+ScanRefer,XR-EmbodiedPlanning,2
+Nr3D,XR-EmbodiedPlanning,2
+ScanQA,XR-EmbodiedPlanning,2
