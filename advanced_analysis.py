@@ -35,6 +35,7 @@ class AdvancedAnalysis:
     def load_and_clean_data(self):
         print("Loading and cleaning data...")
         self.df = pd.read_excel(self.excel_file)
+        self.df = self.df[self.df['Year'].isin([2023, 2024, 2025])]
 
         col_mapping = {}
         for col in self.df.columns:

@@ -18,6 +18,7 @@ GRIT,2
 MMBench,2
 CC3M,2
 CC12M,2
+Matterport3D (MP3D),2
 ARKitScenes,2
 MultiScan,2
 VirtualHome,2
@@ -30,8 +31,6 @@ SemanticKITTI,2
 KITTI-360,2
 NR3D,2
 XR-Scene,2
-Room-for-Room (R4R),2
-Sr3D+,2
 CVDN,2
 SOON,2
 LLaVA-23k,2
@@ -53,6 +52,7 @@ LAION,2
 VizWiz,2
 Real-world AR application image streams,2
 Text2Map (Text2Map-Test),1
+Room-to-Room (R2R),1
 MagicBrush image-editing dataset,1
 Moat,1
 FreePDK45,1
@@ -213,8 +213,6 @@ VQA2.0,1
 "Dataset 4 (Hierarchical, 1,056 queries)",1
 "Dataset 5 (General knowledge, 20 questions)",1
 "Real osmAG map (University campus, used in real-life experiment)",1
-R2R (Room-to-Room),1
-Clemson-VLN (field-collected),1
 MARCER reference dataset (54 manually annotated examples),1
 Participant study data (15 participants),1
 "Custom hallway image dataset (robot-captured left/front/right views, offline pre-recorded)",1
@@ -291,10 +289,6 @@ ABO,1
 Fyts,1
 3D-FUTURE,1
 Synthetic ScanNet-derived point-cloud-text dataset (generated with CLIPCap),1
-MT-EQA,1
-House3D,1
-SUNCG,1
-EQA-v1,1
 Custom Polycam-captured in-the-wild scenes (13 scenes),1
 COCO (used for in-distribution label set),1
 LAION-2B (pretraining dataset for OpenCLIP ViT-B/16),1
@@ -336,17 +330,14 @@ ScanNet485,1
 NYU (NYU-40 labels),1
 DyS2Change,1
 SUNRGBD2Change,1
-WikiScenes (Wikimedia Commons landmark images with COLMAP 3D reconstructions),1
 ReferIt3D (Nr3D),1
 SR3D,1
 ImputeRefer,1
 SMPL-X,1
 SMPLite-X,1
 ScanERU,1
-ScanRef,1
 RoomTour3D,1
 From Anywhere to Object (FAO / SOON),1
-ScanNet (source of scenes),1
 ScanScribe,1
 3R-Scan,1
 ReferIt3D,1
@@ -422,8 +413,6 @@ Oxford RobotCar,1
 Virtual Gallery,1
 CIFAR-10,1
 SURD,1
-Habitat simulator (using MP3D scans),1
-SUN-RGBD,1
 Review-Rebuttal (RR) dataset (RR-submission-v2,1
 RR-passage),1
 OpenReview peer-review corpus (scraped ICML and NIPS/NeurIPS reviews and rebuttals),1
@@ -507,8 +496,6 @@ ICAGC 2024 Track 1 dataset (Inspirational and Convincing Audio Generation Challe
 "Internal multilingual collected speech dataset (video platforms and podcasts, ~95k hours, Chinese and English)",1
 "Original high‑definition images of geometric shapes (cube, space frame, octet lattice, Kelvin lattice)",1
 "Original SEM images of biological nanostructures (spider web, sponge, sea urchin, wood, fish‑skin)",1
-Custom captured guitar-player image dataset (proprietary) — 400 images used for LLM-network training,1
-"100 images used for testing (USB camera, 320x240)",1
 DESCRIBE3D,1
 HeadSpace,1
 FaceScape,1
@@ -526,12 +513,6 @@ MSR-VTT,1
 WebVid,1
 MS-COCO (Karpathy split),1
 Fine-Grained Open-Vocabulary Detection (FG-OVD) suite,1
-Facestar,1
-Lip2Wav,1
-GRID,1
-MIT Impulse Response Survey,1
-VoxCeleb2,1
-Audioset,1
 ViDDAR-Dataset (custom open-source),1
 "In-house real-world image dataset (144 images, 17 classes)",1
 "In-house Unity virtual-scene image dataset (280 images, 15 classes)",1
@@ -545,8 +526,6 @@ Viking village),1
 Emilia–Romagna wine labels dataset (subset of the AWR wine database from [4]),1
 Topography-of-the-netherlands-in-3d (DenHaag subset),1
 The Hague buildings text corpus (DenHaag Dataplatform),1
-ActivityNet Captions,1
-YouCookII,1
 ViDDAR dataset (custom open-source dataset),1
 Curated dataset of 500 annotated animation script scenes,1
 Benchmark set of 30 animation scripts (manually annotated ground-truth),1

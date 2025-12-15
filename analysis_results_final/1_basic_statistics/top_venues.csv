@@ -1,21 +1,21 @@
 Venue,Count,Percentage
-2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR),18,5.0
-CVPR 2024,13,3.6111111111111107
-2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR),13,3.6111111111111107
-CVPR 2025,12,3.3333333333333335
-IEEE Access,11,3.0555555555555554
-IEEE Robotics and Automation Letters,9,2.5
-arXiv,7,1.9444444444444444
-2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR),6,1.6666666666666667
-CVPR 2023,6,1.6666666666666667
-IEEE Transactions on Circuits and Systems for Video Technology,5,1.3888888888888888
-IEEE Transactions on Multimedia,5,1.3888888888888888
-IEEE Transactions on Geoscience and Remote Sensing,5,1.3888888888888888
-2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS),5,1.3888888888888888
-2023 IEEE/CVF International Conference on Computer Vision (ICCV),5,1.3888888888888888
-"ICASSP 2025 - 2025 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",4,1.1111111111111112
-2023 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV),4,1.1111111111111112
-ICRA 2024,3,0.8333333333333334
-IEEE VRW 2024,3,0.8333333333333334
-IEEE Transactions on Image Processing,3,0.8333333333333334
-2024 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct),3,0.8333333333333334
+2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR),18,5.232558139534884
+CVPR 2024,13,3.77906976744186
+2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR),13,3.77906976744186
+CVPR 2025,12,3.488372093023256
+IEEE Access,11,3.1976744186046515
+IEEE Robotics and Automation Letters,9,2.616279069767442
+arXiv,7,2.0348837209302326
+2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR),6,1.744186046511628
+CVPR 2023,6,1.744186046511628
+2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS),5,1.4534883720930232
+2023 IEEE/CVF International Conference on Computer Vision (ICCV),5,1.4534883720930232
+IEEE Transactions on Geoscience and Remote Sensing,5,1.4534883720930232
+IEEE Transactions on Circuits and Systems for Video Technology,5,1.4534883720930232
+IEEE Transactions on Multimedia,5,1.4534883720930232
+"ICASSP 2025 - 2025 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",4,1.1627906976744187
+2023 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV),4,1.1627906976744187
+IEEE Transactions on Image Processing,3,0.872093023255814
+ICRA 2024,3,0.872093023255814
+CVPR,3,0.872093023255814
+2024 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct),3,0.872093023255814

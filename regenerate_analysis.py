@@ -32,6 +32,7 @@ class ComprehensiveAnalysis:
 
         print(f"Loading data from {excel_file}...")
         self.df = pd.read_excel(excel_file)
+        self.df = self.df[self.df['Year'].isin([2023, 2024, 2025])]
         print(f"Loaded {len(self.df)} papers")
 
         self.sr_cols = [col for col in self.df.columns if col.startswith('SR-')]

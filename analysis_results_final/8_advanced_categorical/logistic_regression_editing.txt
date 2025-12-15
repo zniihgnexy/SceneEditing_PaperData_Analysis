@@ -3,8 +3,8 @@
 Dep. Variable:                      y   No. Observations:                  360
 Model:                          Logit   Df Residuals:                      343
 Method:                           MLE   Df Model:                           16
-Date:                Mon, 08 Dec 2025   Pseudo R-squ.:                  0.3206
-Time:                        13:54:18   Log-Likelihood:                -148.24
+Date:                Thu, 11 Dec 2025   Pseudo R-squ.:                  0.3206
+Time:                        12:52:53   Log-Likelihood:                -148.24
 converged:                      False   LL-Null:                       -218.19
 Covariance Type:            nonrobust   LLR p-value:                 7.567e-22
 ===============================================================================
